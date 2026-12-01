@@ -19,6 +19,39 @@ function sourceLink(label, url) {
   return a;
 }
 
+function renderCountrySummary() {
+  const counts = new Map();
+  let unverified = 0;
+  let multiple = 0;
+  for (const profile of data.profiles) {
+    const countries = [...new Set(profile.studyCountries)];
+    if (!countries.length) unverified++;
+    if (countries.length > 1) multiple++;
+    for (const country of countries) counts.set(country, (counts.get(country) || 0) + 1);
+  }
+
+  const entries = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const max = entries[0]?.[1] || 1;
+  const list = $('#countryBreakdown');
+  list.replaceChildren();
+  for (const [country, count] of entries) {
+    const item = el('div', 'country-item');
+    const label = el('div', 'country-item-label');
+    label.append(el('span', '', country), el('strong', '', String(count)));
+    const track = el('div', 'country-track');
+    track.setAttribute('aria-hidden', 'true');
+    const bar = el('span', 'country-bar');
+    bar.style.width = `${Math.round(count / max * 100)}%`;
+    track.append(bar);
+    item.append(label, track);
+    list.append(item);
+  }
+  const notes = [];
+  if (multiple) notes.push(`${multiple} ${multiple === 1 ? 'profile lists' : 'profiles list'} more than one country`);
+  if (unverified) notes.push(`${unverified} ${unverified === 1 ? 'profile has' : 'profiles have'} no verified study country`);
+  $('#countrySummaryNote').textContent = notes.length ? `${notes.join('; ')}. Each profile is counted once per country.` : 'Each profile is counted once per country.';
+}
+
 function records() {
   const rows = [];
   const featured = ['s-jaishankar', 'rajnath-singh', 'g-kishan-reddy', 'amit-shah', 'jyotiraditya-scindia', 'piyush-goyal'];
@@ -172,6 +205,7 @@ async function refresh() {
   $('#coverageMinisters').textContent = data.roster.ministers.length;
   $('#coverageProfiles').textContent = data.profiles.length;
   $('#rosterLink').href = data.roster.source;
+  renderCountrySummary();
   renderTable();
   renderDetail();
 }
