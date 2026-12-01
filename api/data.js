@@ -1,7 +1,7 @@
 import { roster } from '../roster.js';
 import { leaders, allProfiles } from '../leaders.js';
 
-export function GET() {
+export function publicData() {
   const publicRoster = {
     source: roster.source,
     ministers: roster.ministers.map(({
@@ -19,8 +19,12 @@ export function GET() {
     ministerId, person, relation, relationSource, education,
     educationSource, studyCountries
   }));
+  return { roster: publicRoster, leaders, profiles: publicProfiles };
+}
+
+export function GET() {
   return Response.json(
-    { roster: publicRoster, leaders, profiles: publicProfiles },
+    publicData(),
     { headers: { 'cache-control': 'public, s-maxage=300' } }
   );
 }

@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <title>Know Your Leaders — Sourced Indian political leader directory</title>
-  <meta name="description" content="A sourced directory of Indian Union and state cabinet leaders, chief ministers, and party figures, with verified study details for adult children where available.">
+  <title>Know Your Leaders — Where politicians’ adult children studied</title>
+  <meta name="description" content="Sourced education and study countries for adult children of Indian political leaders, with direct links to public records and reporting.">
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" defer></script>
   <script src="/analytics-init.js" defer></script>
@@ -26,16 +26,15 @@
     <section id="directory" class="directory-shell">
       <div class="intro">
         <div>
-          <h1>Where they studied,<br class="mobile-break"> with sources.</h1>
-          <p>Indian political leaders, with sourced education and study countries for adult children where verified.</p>
+          <h1>Where leaders’ children studied,<br class="mobile-break"> with sources.</h1>
+          <p>Where adult children of Indian political leaders studied, with a source for every education claim.</p>
         </div>
-        <a id="rosterLink" class="roster-link" target="_blank" rel="noopener noreferrer">Official Cabinet roster</a>
       </div>
 
       <div class="coverage" aria-label="Directory coverage">
-        <span><strong id="coverageMinisters">—</strong> office records</span>
-        <span><strong id="coverageStates">—</strong> states and UTs in the cabinet snapshot</span>
         <span><strong id="coverageProfiles">—</strong> sourced adult profiles</span>
+        <span><strong id="coverageLeaders">—</strong> leaders with verified child education</span>
+        <span><strong id="coverageMinisters">—</strong> office records indexed</span>
       </div>
 
       <section class="country-summary" aria-labelledby="countrySummaryTitle">
@@ -54,12 +53,11 @@
           <div class="toolbar">
             <label class="search-control">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m15.6 15.6 5 5"></path></svg>
-              <input id="search" type="search" placeholder="Search leader, party, state, education..." aria-label="Search directory">
+              <input id="search" type="search" placeholder="Search leader, adult child, university..." aria-label="Search directory">
             </label>
             <div class="filters" aria-label="Filter records">
-              <button class="filter active" data-filter="all" type="button">All records</button>
-              <button class="filter" data-filter="documented" type="button">Adult profiles</button>
-              <button class="filter" data-filter="gaps" type="button">Research gaps</button>
+              <button class="filter active" data-filter="documented" type="button">Adult profiles</button>
+              <button class="filter" data-filter="all" type="button">All leaders</button>
             </div>
             <label class="country-control category-control">
               <span>Office</span>
@@ -83,21 +81,17 @@
               <span>Study country</span>
               <select id="countryFilter" aria-label="Filter by study country">
                 <option value="all">All countries</option>
-                <option value="India">India</option>
-                <option value="United Kingdom">United Kingdom</option>
-                <option value="United States">United States</option>
-                <option value="unknown">Not verified</option>
               </select>
             </label>
           </div>
-          <div class="table-meta"><h2>Directory</h2><p id="resultCount" role="status"></p></div>
+          <div class="table-meta"><h2 id="directoryTitle">Adult education records</h2><p id="resultCount" role="status"></p></div>
           <p class="mobile-table-hint">Scroll sideways to see country and sources.</p>
           <div class="table-scroll" role="region" aria-label="Scrollable directory table" tabindex="0">
             <table class="record-table">
               <caption class="sr-only">Sourced leader office records and verified adult-child education information</caption>
               <thead><tr>
-                <th scope="col">Leader / office</th>
                 <th scope="col">Adult child / context</th>
+                <th scope="col">Leader / office</th>
                 <th scope="col">Education</th>
                 <th scope="col">Study country</th>
                 <th scope="col">Sources</th>
@@ -106,7 +100,7 @@
             </table>
           </div>
           <button id="loadMore" class="load-more" type="button" hidden>Show more records</button>
-          <p class="table-note">“Not verified” means a source-backed detail is not available in this directory.</p>
+          <p class="table-note">The profile view shows sourced adult education. “All leaders” includes office records without verified child education.</p>
         </section>
 
         <aside id="detail" class="detail-panel" aria-label="Selected record details"></aside>

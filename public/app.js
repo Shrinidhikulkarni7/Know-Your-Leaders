@@ -1,7 +1,7 @@
 let data;
-let selected = 's-jaishankar';
-let selectedPerson = 'Dhruva Jaishankar';
-let filter = 'all';
+let selected = null;
+let selectedPerson = null;
+let filter = 'documented';
 let shown = 80;
 const $ = selector => document.querySelector(selector);
 const el = (tag, className = '', content) => {
@@ -66,18 +66,19 @@ function filteredRows() {
   const category = $('#categoryFilter').value;
   const state = $('#stateFilter').value;
   const party = $('#partyFilter').value;
-  return allRows().filter(({ leader, profile }) => {
+  const rows = allRows().filter(({ leader, profile }) => {
     if (category !== 'all' && leader.category !== category) return false;
     if (state !== 'all' && leader.state !== state) return false;
     if (party !== 'all' && leader.party !== party) return false;
     if (filter === 'documented' && !profile) return false;
-    if (filter === 'gaps' && (profile || /no children|only young children/i.test(leader.familyStatus || ''))) return false;
     const countries = profile?.studyCountries || leader.contextStudyCountries || [];
     if (country !== 'all' && (country === 'unknown' ? countries.length : !countries.includes(country))) return false;
     const terms = [leader.name, leader.role, leader.portfolio, leader.party, leader.state, leader.period,
       leader.familyStatus, leader.contextEducation, profile?.person, profile?.education, countries.join(' ')];
     return !query || terms.filter(Boolean).join(' ').toLowerCase().includes(query);
   });
+  if (filter === 'documented') rows.sort((a, b) => a.leader.name.localeCompare(b.leader.name) || a.profile.person.localeCompare(b.profile.person));
+  return rows;
 }
 function roleLine(leader) {
   const office = leader.category === 'Union Cabinet' && leader.portfolio && leader.role !== 'Prime Minister'
@@ -92,7 +93,9 @@ function renderTable() {
   const body = $('#recordRows');
   body.replaceChildren();
   const unique = new Set(visible.map(row => row.leader.name.toLowerCase())).size;
-  $('#resultCount').textContent = `${visible.length} ${visible.length === 1 ? 'record' : 'records'} · ${unique} leaders`;
+  const noun = filter === 'documented' ? 'adult profiles' : 'office records';
+  $('#directoryTitle').textContent = filter === 'documented' ? 'Adult education records' : 'Leader index';
+  $('#resultCount').textContent = `${visible.length} ${noun} · ${unique} leaders`;
   $('#loadMore').hidden = visible.length <= shown;
   if (!visible.length) {
     const row = el('tr');
@@ -146,7 +149,7 @@ function renderTable() {
       sources.append(sourceLink('Education', profile.educationSource));
       if (profile.relationSource !== profile.educationSource) sources.append(sourceLink('Relationship', profile.relationSource));
     } else if (leader.familyStatusSource) sources.append(sourceLink('Family context', leader.familyStatusSource));
-    row.append(leaderCell, personCell, educationCell, studyCell, sources);
+    row.append(personCell, leaderCell, educationCell, studyCell, sources);
     fragment.append(row);
   }
   body.append(fragment);
@@ -168,20 +171,22 @@ function sourceItem(label, url) {
 }
 function renderDetail() {
   if (!data) return;
-  const leader = data.leaders.find(item => item.id === selected) || data.leaders[0];
-  if (!leader) return;
-  const profile = data.profiles.find(item => item.ministerId === leader.id && item.person === selectedPerson);
   const panel = $('#detail');
+  const leader = data.leaders.find(item => item.id === selected);
+  if (!leader) {
+    panel.replaceChildren(el('p', 'detail-context', 'Select a record to see its sources.'));
+    return;
+  }
+  const profile = data.profiles.find(item => item.ministerId === leader.id && item.person === selectedPerson);
   panel.replaceChildren();
   const heading = el('div', 'detail-heading');
-  heading.append(el('h2', '', leader.name), el('p', '', roleLine(leader)), el('p', 'detail-period', leader.period));
-  panel.append(heading);
-  const record = detailSection(profile ? 'Adult child profile' : 'Family context');
   if (profile) {
-    const person = el('p', 'detail-person', profile.person);
-    person.append(el('span', 'detail-relation', profile.relation));
-    record.append(person);
-  } else record.append(el('p', 'detail-context', leader.familyStatus || 'No sourced adult-child education profile is available for this leader.'));
+    heading.append(el('h2', '', profile.person), el('p', '', `${profile.relation} of ${leader.name}`));
+  } else heading.append(el('h2', '', leader.name));
+  heading.append(el('p', '', roleLine(leader)), el('p', 'detail-period', leader.period));
+  panel.append(heading);
+  const record = detailSection(profile ? 'Education' : 'Family context');
+  if (!profile) record.append(el('p', 'detail-context', leader.familyStatus || 'No sourced adult-child education profile is available for this leader.'));
   const facts = el('dl', 'fact-list');
   facts.append(factRow('Education', profile?.education || leader.contextEducation),
     factRow('Study country', (profile?.studyCountries || leader.contextStudyCountries || []).join(', ')));
@@ -202,9 +207,8 @@ async function refresh() {
   if (!response.ok) throw new Error('Could not load directory');
   data = await response.json();
   $('#coverageMinisters').textContent = data.leaders.length;
-  $('#coverageStates').textContent = new Set(data.leaders.filter(item => item.category === 'State Cabinet').map(item => item.state)).size;
   $('#coverageProfiles').textContent = data.profiles.length;
-  $('#rosterLink').href = data.roster.source;
+  $('#coverageLeaders').textContent = new Set(data.profiles.map(item => item.ministerId)).size;
   const states = [...new Set(data.leaders.map(item => item.state).filter(Boolean))].sort();
   $('#stateFilter').append(...states.map(state => {
     const option = el('option', '', state);
@@ -217,11 +221,32 @@ async function refresh() {
     option.value = party;
     return option;
   }));
+  const countries = [...new Set(data.profiles.flatMap(item => item.studyCountries || []))].sort();
+  $('#countryFilter').append(...countries.map(country => {
+    const option = el('option', '', country);
+    option.value = country;
+    return option;
+  }));
+  const unknown = el('option', '', 'Not verified');
+  unknown.value = 'unknown';
+  $('#countryFilter').append(unknown);
   renderCountrySummary();
+  const first = filteredRows()[0];
+  selected = first?.leader.id || null;
+  selectedPerson = first?.profile?.person || null;
   renderTable();
   renderDetail();
 }
-function resetAndRender() { shown = 80; renderTable(); }
+function resetAndRender() {
+  shown = 80;
+  const rows = filteredRows();
+  if (!rows.some(row => row.leader.id === selected && (row.profile?.person || null) === selectedPerson)) {
+    selected = rows[0]?.leader.id || null;
+    selectedPerson = rows[0]?.profile?.person || null;
+  }
+  renderTable();
+  renderDetail();
+}
 $('#search').addEventListener('input', resetAndRender);
 for (const selector of ['#countryFilter', '#categoryFilter', '#stateFilter', '#partyFilter']) $(selector).addEventListener('change', resetAndRender);
 $('#loadMore').addEventListener('click', () => { shown += 80; renderTable(); });

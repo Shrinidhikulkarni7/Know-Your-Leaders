@@ -68,7 +68,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .table-meta p{font-size:12px;font-weight:700;color:var(--muted);margin:0}
 .table-scroll{border:1px solid var(--line);max-height:685px;overflow:auto;scrollbar-color:#bdc8d3 #f6f8fa}
 .record-table{width:100%;min-width:760px;border-collapse:collapse;table-layout:fixed;text-align:left}
-.record-table th:nth-child(1){width:20%}.record-table th:nth-child(2){width:21%}.record-table th:nth-child(3){width:31%}.record-table th:nth-child(4){width:12%}.record-table th:nth-child(5){width:16%}
+.record-table th:nth-child(1){width:21%}.record-table th:nth-child(2){width:20%}.record-table th:nth-child(3){width:31%}.record-table th:nth-child(4){width:12%}.record-table th:nth-child(5){width:16%}
 .record-table thead{position:sticky;top:0;z-index:2;background:#eef1f5;box-shadow:0 1px 0 var(--line)}
 .record-table th{padding:13px 11px;font:700 14px/1.25 Georgia,'Times New Roman',serif;color:var(--ink);vertical-align:bottom}
 .record-table td{border-top:1px solid var(--line-soft);padding:13px 11px;vertical-align:top;font-size:14px;line-height:1.45;color:var(--text);overflow-wrap:anywhere}
@@ -81,7 +81,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .table-ministry,.person-relation,.gap-context{display:block;margin-top:4px;color:#737f91;font-size:11px;line-height:1.35}
 .table-period{display:block;margin-top:4px;color:#8894a3;font-size:11px;line-height:1.35}
 .gap-context{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.table-person{font-weight:600}
+.table-person{font-weight:700}
 .gap-label{display:block;color:#786b60;font-size:12px;font-weight:700}
 .record-table td.unknown-cell{color:#858fa0}
 .education-cell>span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -113,6 +113,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .fact-list dd{margin:0;color:var(--text);font-size:13px;line-height:1.45}
 .fact-list dd.unknown{color:#8994a3}
 .detail-context{font-size:13px;line-height:1.55;color:#5e6a7e;margin:0}
+.fact-list+.detail-context{margin-top:12px}
 .source-list{list-style:none;padding:0;margin:0}
 .source-list li{border-top:1px solid var(--line-soft);padding:8px 0}
 .source-list li:first-child{border-top:0}

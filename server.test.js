@@ -32,13 +32,13 @@ test('roster, evidence queue, and moderation', async () => {
   const initial = await request('GET', '/api/data');
   assert.equal(initial.status, 200);
   assert.equal(initial.body.roster.ministers.length, 30);
-  assert.equal(initial.body.profiles.length, 31);
-  assert.equal(initial.body.profiles.filter(p => p.settlement).length, 2);
+  assert.equal(initial.body.profiles.length, 60);
+  assert.equal(initial.body.profiles.filter(p => p.settlement || p.citizenship).length, 0);
   const profiledMinisters = new Set(initial.body.profiles.map(p => p.ministerId));
-  assert.equal(profiledMinisters.size, 22);
+  assert.equal(profiledMinisters.size, 44);
   const leaderIds = new Set(initial.body.leaders.map(leader => leader.id));
-  assert.equal(initial.body.leaders.length, 726);
-  assert.equal(leaderIds.size, 726);
+  assert.equal(initial.body.leaders.length, 727);
+  assert.equal(leaderIds.size, 727);
   for (const profile of initial.body.profiles) assert.ok(leaderIds.has(profile.ministerId));
   for (const minister of initial.body.roster.ministers) {
     assert.ok(profiledMinisters.has(minister.id) || minister.familyStatusSource, `${minister.name} lacks context`);
@@ -49,10 +49,8 @@ test('roster, evidence queue, and moderation', async () => {
     assert.match(profile.educationSource, /^https:\/\//);
     assert.match(profile.relationSource, /^https:\/\//);
     assert.ok(Array.isArray(profile.studyCountries), `${profile.person} needs an explicit study-country value`);
-    for (const country of profile.studyCountries) assert.ok(['India', 'United Kingdom', 'United States'].includes(country));
-    if (profile.settlement) assert.match(profile.settlementSource, /^https:\/\//);
-    if (profile.residenceCountry) assert.ok(profile.settlementSource, `${profile.person} needs a residence source`);
-    assert.ok(profile.note);
+    for (const country of profile.studyCountries) assert.ok(['India', 'United Kingdom', 'United States', 'Canada', 'Australia', 'Switzerland'].includes(country));
+    assert.equal(profile.note, undefined);
   }
   const bad = await request('POST', '/api/submit', { ministerId: 's-jaishankar', person: 'Someone', field: 'citizenship', claim: 'Unsupported claim', source: 'javascript:alert(1)' });
   assert.equal(bad.status, 400);

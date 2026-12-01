@@ -111,6 +111,14 @@ records.append({
     'source': 'https://indianexpress.com/about/k-chandrashekar-rao/',
     'sourceLabel': 'CM tenure profile', 'sourceDate': 'through 2023'
 })
+records.append({
+    'id': 'cm-history-bihar-nitish', 'name': 'Nitish Kumar',
+    'category': 'Chief Minister', 'role': 'Former chief minister',
+    'party': 'Janata Dal (United)', 'state': 'Bihar',
+    'period': 'Former CM as of Nov 2026; served since 2005',
+    'source': 'https://cm.bihar.gov.in/users/viewnews.aspx?id=4484',
+    'sourceLabel': 'Bihar CM Secretariat', 'sourceDate': '2026-11-04'
+})
 
 party_leaders = [
     ('Mallikarjun Kharge', 'Congress president', 'Indian National Congress', 'https://inc.in/leadership/shri-mallikarjun-kharge'),
@@ -145,4 +153,4 @@ for index, (name, role, party, source) in enumerate(party_leaders):
 
 payload = json.dumps(records, ensure_ascii=False, separators=(',', ':'))
 (ROOT / 'leader-index.js').write_text('export const additionalLeaders = ' + payload + ';\n')
-print(f'{len(records)} additional office records: {len(grouped)} Union, {len(state)} state, {len(cm_grouped) + 1} chief minister, {len(party_leaders)} party')
+print(f'{len(records)} additional office records: {len(grouped)} Union, {len(state)} state, {len(cm_grouped) + 2} chief minister, {len(party_leaders)} party')
