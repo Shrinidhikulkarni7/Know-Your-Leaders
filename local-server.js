@@ -3,7 +3,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { roster, profiles } from './roster.js';
+import { roster } from './roster.js';
+import { leaders, allProfiles } from './leaders.js';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const dataPath = process.env.DATA_PATH || path.join(root, 'data/forum.json');
@@ -66,7 +67,7 @@ async function handle(req, res) {
 
   try {
     if (req.method === 'GET' && url.pathname === '/api/data') {
-      return json(res, 200, { roster, profiles, published: state.published, communityEnabled: true });
+      return json(res, 200, { roster, leaders, profiles: allProfiles, published: state.published, communityEnabled: true });
     }
     if (req.method === 'GET' && url.pathname === '/api/pending') {
       return authorized(req) ? json(res, 200, state.pending) : json(res, 401, { error: 'Admin token required' });

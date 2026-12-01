@@ -32,10 +32,14 @@ test('roster, evidence queue, and moderation', async () => {
   const initial = await request('GET', '/api/data');
   assert.equal(initial.status, 200);
   assert.equal(initial.body.roster.ministers.length, 30);
-  assert.equal(initial.body.profiles.length, 23);
+  assert.equal(initial.body.profiles.length, 31);
   assert.equal(initial.body.profiles.filter(p => p.settlement).length, 2);
   const profiledMinisters = new Set(initial.body.profiles.map(p => p.ministerId));
-  assert.equal(profiledMinisters.size, 15);
+  assert.equal(profiledMinisters.size, 22);
+  const leaderIds = new Set(initial.body.leaders.map(leader => leader.id));
+  assert.equal(initial.body.leaders.length, 726);
+  assert.equal(leaderIds.size, 726);
+  for (const profile of initial.body.profiles) assert.ok(leaderIds.has(profile.ministerId));
   for (const minister of initial.body.roster.ministers) {
     assert.ok(profiledMinisters.has(minister.id) || minister.familyStatusSource, `${minister.name} lacks context`);
     for (const country of minister.contextStudyCountries) assert.ok(['India', 'United Kingdom', 'United States'].includes(country));

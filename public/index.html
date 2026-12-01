@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <title>Know Your Leaders — Sourced cabinet family directory</title>
-  <meta name="description" content="Sourced information on where adult children of India's Prime Minister and Union Cabinet ministers studied.">
+  <title>Know Your Leaders — Sourced Indian political leader directory</title>
+  <meta name="description" content="A sourced directory of Indian Union and state cabinet leaders, chief ministers, and party figures, with verified study details for adult children where available.">
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" defer></script>
   <script src="/analytics-init.js" defer></script>
@@ -27,14 +27,15 @@
       <div class="intro">
         <div>
           <h1>Where they studied,<br class="mobile-break"> with sources.</h1>
-          <p>Education and study countries reported for adult children of India’s Prime Minister and Union Cabinet ministers.</p>
+          <p>Indian political leaders, with sourced education and study countries for adult children where verified.</p>
         </div>
-        <a id="rosterLink" class="roster-link" target="_blank" rel="noopener noreferrer">Official Cabinet roster <span aria-hidden="true">↗</span></a>
+        <a id="rosterLink" class="roster-link" target="_blank" rel="noopener noreferrer">Official Cabinet roster</a>
       </div>
 
       <div class="coverage" aria-label="Directory coverage">
-        <span><strong id="coverageMinisters">30</strong> ministers</span>
-        <span><strong id="coverageProfiles">23</strong> sourced adult profiles</span>
+        <span><strong id="coverageMinisters">—</strong> office records</span>
+        <span><strong id="coverageStates">—</strong> states and UTs in the cabinet snapshot</span>
+        <span><strong id="coverageProfiles">—</strong> sourced adult profiles</span>
       </div>
 
       <section class="country-summary" aria-labelledby="countrySummaryTitle">
@@ -49,17 +50,35 @@
       </section>
 
       <div class="workspace">
-        <section class="directory-column" aria-label="Cabinet records">
+        <section class="directory-column" aria-label="Political leader records">
           <div class="toolbar">
             <label class="search-control">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.4"></circle><path d="m15.6 15.6 5 5"></path></svg>
-              <input id="search" type="search" placeholder="Search minister, adult child, institution..." aria-label="Search directory">
+              <input id="search" type="search" placeholder="Search leader, party, state, education..." aria-label="Search directory">
             </label>
             <div class="filters" aria-label="Filter records">
               <button class="filter active" data-filter="all" type="button">All records</button>
               <button class="filter" data-filter="documented" type="button">Adult profiles</button>
               <button class="filter" data-filter="gaps" type="button">Research gaps</button>
             </div>
+            <label class="country-control category-control">
+              <span>Office</span>
+              <select id="categoryFilter" aria-label="Filter by office">
+                <option value="all">All offices</option>
+                <option value="Union Cabinet">Union Cabinet</option>
+                <option value="State Cabinet">State Cabinet</option>
+                <option value="Chief Minister">CM tenure history</option>
+                <option value="Party Leader">Party leaders</option>
+              </select>
+            </label>
+            <label class="country-control state-control">
+              <span>State</span>
+              <select id="stateFilter" aria-label="Filter by state"><option value="all">All states</option></select>
+            </label>
+            <label class="country-control party-control">
+              <span>Party</span>
+              <select id="partyFilter" aria-label="Filter by party"><option value="all">All parties</option></select>
+            </label>
             <label class="country-control">
               <span>Study country</span>
               <select id="countryFilter" aria-label="Filter by study country">
@@ -75,9 +94,9 @@
           <p class="mobile-table-hint">Scroll sideways to see country and sources.</p>
           <div class="table-scroll" role="region" aria-label="Scrollable directory table" tabindex="0">
             <table class="record-table">
-              <caption class="sr-only">Sourced education and study country information for adult children of Union Cabinet ministers</caption>
+              <caption class="sr-only">Sourced leader office records and verified adult-child education information</caption>
               <thead><tr>
-                <th scope="col">Minister</th>
+                <th scope="col">Leader / office</th>
                 <th scope="col">Adult child / context</th>
                 <th scope="col">Education</th>
                 <th scope="col">Study country</th>
@@ -86,6 +105,7 @@
               <tbody id="recordRows"></tbody>
             </table>
           </div>
+          <button id="loadMore" class="load-more" type="button" hidden>Show more records</button>
           <p class="table-note">“Not verified” means a source-backed detail is not available in this directory.</p>
         </section>
 
@@ -95,11 +115,12 @@
 
     <section id="method" class="method">
       <div class="method-inner">
-        <div><h2>About this directory</h2><p>Cabinet roster dated 25 July 2026.</p></div>
+        <div><h2>About this directory</h2><p>Office records are dated and linked to their source.</p></div>
         <div class="method-points">
-          <p><strong>Direct sources.</strong> Education details link to public records, institutions, or reporting.</p>
+          <p><strong>Scope.</strong> Union cabinet service since December 2006, a September 2026 state cabinet snapshot, selected chief minister history and party figures. Historical state cabinets are incomplete.</p>
+          <p><strong>Direct sources.</strong> Office and education details link to records or reporting.</p>
           <p><strong>Adults only.</strong> The directory excludes information about minors and private addresses.</p>
-          <p><strong>Open gaps.</strong> An empty record means we have not verified a detail; it makes no claim about a family.</p>
+          <p><strong>Open gaps.</strong> An empty education field makes no claim about a leader’s family.</p>
         </div>
       </div>
     </section>

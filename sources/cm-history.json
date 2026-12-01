@@ -1,0 +1,1082 @@
+[
+  {
+    "line": 23,
+    "State_Name": "Andhra_Pradesh",
+    "Name": "Dr.Y.S. Rajasekhara Reddy",
+    "Start_Date": "2004-05-14",
+    "End_Date": "2009-05-19",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 24,
+    "State_Name": "Andhra_Pradesh",
+    "Name": "Dr.Y.S. Rajasekhara Reddy",
+    "Start_Date": "2009-05-19",
+    "End_Date": "2009-09-02",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 25,
+    "State_Name": "Andhra_Pradesh",
+    "Name": "Sri. K. Rosaiah",
+    "Start_Date": "2009-09-03",
+    "End_Date": "2010-11-24",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 26,
+    "State_Name": "Andhra_Pradesh",
+    "Name": "Sri. N.Kiran Kumar Reddy",
+    "Start_Date": "2010-11-25",
+    "End_Date": "2014-02-28",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 28,
+    "State_Name": "Andhra_Pradesh",
+    "Name": "Chandrababu Naidu",
+    "Start_Date": "2014-06-02",
+    "End_Date": "2019-05-29",
+    "Party": "TDP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 29,
+    "State_Name": "Andhra_Pradesh",
+    "Name": "Y. S. Jaganmohan Reddy",
+    "Start_Date": "2019-05-30",
+    "End_Date": "Current",
+    "Party": "YSRCP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 41,
+    "State_Name": "Arunachal_Pradesh",
+    "Name": "Gegong Apang",
+    "Start_Date": "2004-10-24",
+    "End_Date": "2007-04-09",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 42,
+    "State_Name": "Arunachal_Pradesh",
+    "Name": "Dorjee Khandu",
+    "Start_Date": "2007-04-10",
+    "End_Date": "2009-10-22",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 43,
+    "State_Name": "Arunachal_Pradesh",
+    "Name": "Dorjee Khandu",
+    "Start_Date": "2009-10-23",
+    "End_Date": "2011-05-04",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 44,
+    "State_Name": "Arunachal_Pradesh",
+    "Name": "Jarbom Gamlin",
+    "Start_Date": "2011-05-05",
+    "End_Date": "2011-10-31",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 45,
+    "State_Name": "Arunachal_Pradesh",
+    "Name": "Nabam Tuki",
+    "Start_Date": "2011-11-01",
+    "End_Date": "2014-05-17",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 46,
+    "State_Name": "Arunachal_Pradesh",
+    "Name": "Nabam Tuki",
+    "Start_Date": "2014-05-18",
+    "End_Date": "2016-01-26",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 48,
+    "State_Name": "Arunachal_Pradesh",
+    "Name": "Kalikho Pul",
+    "Start_Date": "2016-02-19",
+    "End_Date": "2016-07-13",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 49,
+    "State_Name": "Arunachal_Pradesh",
+    "Name": "Nabam Tuki",
+    "Start_Date": "2016-07-13",
+    "End_Date": "2016-07-17",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 50,
+    "State_Name": "Arunachal_Pradesh",
+    "Name": "Pema Khandu",
+    "Start_Date": "2016-07-17",
+    "End_Date": "2019-05-26",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 51,
+    "State_Name": "Arunachal_Pradesh",
+    "Name": "Pema Khandu",
+    "Start_Date": "2019-05-29",
+    "End_Date": "Current",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 70,
+    "State_Name": "Assam",
+    "Name": "Shri Tarun Gogoi",
+    "Start_Date": "2006-05-12",
+    "End_Date": "2011-05-16",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 71,
+    "State_Name": "Assam",
+    "Name": "Shri Tarun Gogoi",
+    "Start_Date": "2011-05-17",
+    "End_Date": "2016-05-21",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 72,
+    "State_Name": "Assam",
+    "Name": "Shri Sarbananda Sonowal",
+    "Start_Date": "2016-05-24",
+    "End_Date": "2021-05-09",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 73,
+    "State_Name": "Assam",
+    "Name": "Shri Himanta Biswa Sarma",
+    "Start_Date": "2021-05-10",
+    "End_Date": "Current",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 92,
+    "State_Name": "Goa",
+    "Name": "Shri Pratapsingh R. Rane",
+    "Start_Date": "2005-06-07",
+    "End_Date": "2007-06-07",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 93,
+    "State_Name": "Goa",
+    "Name": "Shri Digambar Kamat",
+    "Start_Date": "2007-06-08",
+    "End_Date": "2012-03-08",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 94,
+    "State_Name": "Goa",
+    "Name": "Shri Manohar Parrikar",
+    "Start_Date": "2012-03-09",
+    "End_Date": "2014-11-08",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 95,
+    "State_Name": "Goa",
+    "Name": "Shri Laxmikant Parsekar",
+    "Start_Date": "2014-11-08",
+    "End_Date": "2017-03-11",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 96,
+    "State_Name": "Goa",
+    "Name": "Shri Manohar Parrikar",
+    "Start_Date": "2017-03-14",
+    "End_Date": "2019-09-17",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 97,
+    "State_Name": "Goa",
+    "Name": "Shri Pramod Sawant",
+    "Start_Date": "2019-09-17",
+    "End_Date": "2022-03-28",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 98,
+    "State_Name": "Goa",
+    "Name": "Shri Pramod Sawant",
+    "Start_Date": "2022-03-28",
+    "End_Date": "Current",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 125,
+    "State_Name": "Gujarat",
+    "Name": "Shri Narendra Modi",
+    "Start_Date": "2002-12-27",
+    "End_Date": "2008-01-17",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 126,
+    "State_Name": "Gujarat",
+    "Name": "Shri Narendra Modi",
+    "Start_Date": "2008-01-18",
+    "End_Date": "2013-01-22",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 127,
+    "State_Name": "Gujarat",
+    "Name": "Shri Narendra Modi",
+    "Start_Date": "2013-01-23",
+    "End_Date": "2014-05-22",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 128,
+    "State_Name": "Gujarat",
+    "Name": "Smt. Anandiben Patel",
+    "Start_Date": "2014-05-22",
+    "End_Date": "2016-08-07",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 129,
+    "State_Name": "Gujarat",
+    "Name": "Shri Vijaybhai R. Rupani",
+    "Start_Date": "2016-08-07",
+    "End_Date": "2017-12-21",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 130,
+    "State_Name": "Gujarat",
+    "Name": "Shri Vijaybhai R. Rupani",
+    "Start_Date": "2017-12-26",
+    "End_Date": "2021-09-13",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 131,
+    "State_Name": "Gujarat",
+    "Name": "Shri Bhupendrabhai Patel",
+    "Start_Date": "2021-09-13",
+    "End_Date": "Current",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 155,
+    "State_Name": "Haryana",
+    "Name": "Shri Bhupinder Singh Hooda",
+    "Start_Date": "2005-03-05",
+    "End_Date": "2009-10-25",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 156,
+    "State_Name": "Haryana",
+    "Name": "Shri Bhupinder Singh Hooda",
+    "Start_Date": "2009-10-25",
+    "End_Date": "2014-10-25",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 157,
+    "State_Name": "Haryana",
+    "Name": "Shri Manohar Lal Khattar",
+    "Start_Date": "2014-10-26",
+    "End_Date": "2019-10-26",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 158,
+    "State_Name": "Haryana",
+    "Name": "Shri Manohar Lal Khattar",
+    "Start_Date": "2019-10-27",
+    "End_Date": "Current",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 177,
+    "State_Name": "Jammu_&_Kashmir",
+    "Name": "Shri Ghulam Nabi Azad",
+    "Start_Date": "2005-11-02",
+    "End_Date": "2008-07-11",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 179,
+    "State_Name": "Jammu_&_Kashmir",
+    "Name": "Shri Omar Abdullah",
+    "Start_Date": "2009-01-05",
+    "End_Date": "2015-01-08",
+    "Party": "JKN",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 180,
+    "State_Name": "Jammu_&_Kashmir",
+    "Name": "Mufti Mohammad Sayeed 0",
+    "Start_Date": "2015-03-03",
+    "End_Date": "2016-01-07",
+    "Party": "JKPDP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 182,
+    "State_Name": "Jammu_&_Kashmir",
+    "Name": "Ms Mehbooba Mufti",
+    "Start_Date": "2016-04-04",
+    "End_Date": "2018-06-19",
+    "Party": "JPDP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 208,
+    "State_Name": "Karnataka",
+    "Name": "Sri H.D.KUMARA SWAMY",
+    "Start_Date": "2006-02-03",
+    "End_Date": "2007-10-08",
+    "Party": "JD(S)",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 210,
+    "State_Name": "Karnataka",
+    "Name": "Sri B.S.YEDDYURAPPA",
+    "Start_Date": "2007-11-12",
+    "End_Date": "2007-11-19",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 212,
+    "State_Name": "Karnataka",
+    "Name": "Dr B.S.YEDDYURAPPA",
+    "Start_Date": "2008-05-30",
+    "End_Date": "2011-08-04",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 213,
+    "State_Name": "Karnataka",
+    "Name": "Sri D.V.SADANANDA GOWDA",
+    "Start_Date": "2011-08-05",
+    "End_Date": "2012-07-11",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 214,
+    "State_Name": "Karnataka",
+    "Name": "Sri JAGADISH SHETTAR",
+    "Start_Date": "2012-07-12",
+    "End_Date": "2013-05-12",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 215,
+    "State_Name": "Karnataka",
+    "Name": "Sri Siddaramaiah",
+    "Start_Date": "2013-05-13",
+    "End_Date": "2018-05-15",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 216,
+    "State_Name": "Karnataka",
+    "Name": "Sri B.S.YEDDYURAPPA",
+    "Start_Date": "2018-05-17",
+    "End_Date": "2018-05-19",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 217,
+    "State_Name": "Karnataka",
+    "Name": "Sri H.D.KUMARA SWAMY",
+    "Start_Date": "2018-05-23",
+    "End_Date": "2019-07-23",
+    "Party": "JD(S)",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 218,
+    "State_Name": "Karnataka",
+    "Name": "Sri B.S.YEDDYURAPPA",
+    "Start_Date": "2019-07-26",
+    "End_Date": "2021-07-27",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 219,
+    "State_Name": "Karnataka",
+    "Name": "Basavaraj Bommai ",
+    "Start_Date": "2021-07-27",
+    "End_Date": "Current",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 239,
+    "State_Name": "Kerala",
+    "Name": "Shri. V. S. Achuthanandan",
+    "Start_Date": "2006-05-18",
+    "End_Date": "2011-05-14",
+    "Party": "CPM",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 240,
+    "State_Name": "Kerala",
+    "Name": "Shri. Oommen Chandy",
+    "Start_Date": "2011-05-18",
+    "End_Date": "2016-05-20",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 241,
+    "State_Name": "Kerala",
+    "Name": "Shri. Pinarayi Vijayan",
+    "Start_Date": "2016-05-25",
+    "End_Date": "2021-05-03",
+    "Party": "CPM",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 242,
+    "State_Name": "Kerala",
+    "Name": "Shri. Pinarayi Vijayan",
+    "Start_Date": "2021-05-20",
+    "End_Date": "Current",
+    "Party": "CPM",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 269,
+    "State_Name": "Madhya_Pradesh",
+    "Name": "Shri Shivraj Singh Chouhan",
+    "Start_Date": "2005-11-29",
+    "End_Date": "2008-12-12",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 270,
+    "State_Name": "Madhya_Pradesh",
+    "Name": "Shri Shivraj Singh Chouhan",
+    "Start_Date": "2008-12-12",
+    "End_Date": "2013-12-13",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 271,
+    "State_Name": "Madhya_Pradesh",
+    "Name": "Shri Shivraj Singh Chouhan",
+    "Start_Date": "2013-12-14",
+    "End_Date": "2018-12-16",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 272,
+    "State_Name": "Madhya_Pradesh",
+    "Name": "Shri Kamal Nath",
+    "Start_Date": "2018-12-17",
+    "End_Date": "2020-03-22",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 273,
+    "State_Name": "Madhya_Pradesh",
+    "Name": "Shri Shivraj Singh Chouhan",
+    "Start_Date": "2020-03-23",
+    "End_Date": "Current",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 290,
+    "State_Name": "Meghalaya",
+    "Name": "Shri J. D. Rymbai",
+    "Start_Date": "2006-06-15",
+    "End_Date": "2007-03-10",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 291,
+    "State_Name": "Meghalaya",
+    "Name": "Shri D. D. Lapang",
+    "Start_Date": "2007-03-10",
+    "End_Date": "2008-03-19",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 292,
+    "State_Name": "Meghalaya",
+    "Name": "Dr. Donkupar Roy",
+    "Start_Date": "2008-03-19",
+    "End_Date": "2009-03-19",
+    "Party": "UDP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 294,
+    "State_Name": "Meghalaya",
+    "Name": "Shri D. D. Lapang",
+    "Start_Date": "2009-05-13",
+    "End_Date": "2010-04-18",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 295,
+    "State_Name": "Meghalaya",
+    "Name": "Shri Mukul Sangma",
+    "Start_Date": "2010-04-20",
+    "End_Date": "2013-03-05",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 296,
+    "State_Name": "Meghalaya",
+    "Name": "Shri Mukul Sangma",
+    "Start_Date": "2013-03-05",
+    "End_Date": "2018-03-04",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 297,
+    "State_Name": "Meghalaya",
+    "Name": "Shri Conrad Sangma",
+    "Start_Date": "2018-03-06",
+    "End_Date": "Current",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 310,
+    "State_Name": "Mizoram",
+    "Name": "Zoramthanga",
+    "Start_Date": "2003-12-02",
+    "End_Date": "2008-12-09",
+    "Party": "MNF",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 311,
+    "State_Name": "Mizoram",
+    "Name": "Lal Thanhawla",
+    "Start_Date": "2008-12-10",
+    "End_Date": "2013-12-11",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 312,
+    "State_Name": "Mizoram",
+    "Name": "Lal Thanhawla",
+    "Start_Date": "2013-12-12",
+    "End_Date": "2018-12-14",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 313,
+    "State_Name": "Mizoram",
+    "Name": "Zoramthanga",
+    "Start_Date": "2018-12-15",
+    "End_Date": "Current",
+    "Party": "MNF",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 333,
+    "State_Name": "Nagaland",
+    "Name": "Neiphiu Rio",
+    "Start_Date": "2003-03-06",
+    "End_Date": "2008-01-03",
+    "Party": "NPF",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 335,
+    "State_Name": "Nagaland",
+    "Name": "Neiphiu Rio",
+    "Start_Date": "2008-03-12",
+    "End_Date": "2013-02-27",
+    "Party": "NPF",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 336,
+    "State_Name": "Nagaland",
+    "Name": "Neiphiu Rio",
+    "Start_Date": "2013-02-28",
+    "End_Date": "2014-05-23",
+    "Party": "NPF",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 337,
+    "State_Name": "Nagaland",
+    "Name": "T.R. Zeliang",
+    "Start_Date": "2014-05-24",
+    "End_Date": "2017-02-19",
+    "Party": "NPF",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 338,
+    "State_Name": "Nagaland",
+    "Name": "Dr.Shurhozelie Liezietsu",
+    "Start_Date": "2017-02-22",
+    "End_Date": "2017-07-18",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 339,
+    "State_Name": "Nagaland",
+    "Name": "T.R. Zeliang",
+    "Start_Date": "2017-07-19",
+    "End_Date": "2018-03-07",
+    "Party": "NPF",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 340,
+    "State_Name": "Nagaland",
+    "Name": "Neiphiu Rio",
+    "Start_Date": "2018-03-08",
+    "End_Date": "Current",
+    "Party": "NDPP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 360,
+    "State_Name": "Odisha",
+    "Name": "Shri Naveen Patnaik",
+    "Start_Date": "2004-05-16",
+    "End_Date": "2009-05-21",
+    "Party": "BJD",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 361,
+    "State_Name": "Odisha",
+    "Name": "Shri Naveen Patnaik",
+    "Start_Date": "2009-05-21",
+    "End_Date": "2014-05-21",
+    "Party": "BJD",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 362,
+    "State_Name": "Odisha",
+    "Name": "Shri Naveen Patnaik",
+    "Start_Date": "2014-05-21",
+    "End_Date": "2019-05-29",
+    "Party": "BJD",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 363,
+    "State_Name": "Odisha",
+    "Name": "Shri Naveen Patnaik",
+    "Start_Date": "2019-05-29",
+    "End_Date": "Current",
+    "Party": "BJD",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 383,
+    "State_Name": "Rajasthan",
+    "Name": "Smt. Vasundhara Raje",
+    "Start_Date": "2003-12-08",
+    "End_Date": "2008-12-13",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 384,
+    "State_Name": "Rajasthan",
+    "Name": "Ashok Gehlot",
+    "Start_Date": "2008-12-13",
+    "End_Date": "2013-12-13",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 385,
+    "State_Name": "Rajasthan",
+    "Name": "Smt. Vasundhara Raje",
+    "Start_Date": "2013-12-13",
+    "End_Date": "2018-12-17",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 386,
+    "State_Name": "Rajasthan",
+    "Name": "Ashok Gehlot",
+    "Start_Date": "2018-12-17",
+    "End_Date": "Current",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 397,
+    "State_Name": "Sikkim",
+    "Name": "Pawan Kumar Chamling",
+    "Start_Date": "2004-05-21",
+    "End_Date": "2009-05-20",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 398,
+    "State_Name": "Sikkim",
+    "Name": "Pawan Kumar Chamling",
+    "Start_Date": "2009-05-20",
+    "End_Date": "2014-05-21",
+    "Party": "SDF",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 399,
+    "State_Name": "Sikkim",
+    "Name": "Pawan Kumar Chamling",
+    "Start_Date": "2014-05-21",
+    "End_Date": "2019-05-27",
+    "Party": "SDF",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 400,
+    "State_Name": "Sikkim",
+    "Name": "Prem Singh Tamang",
+    "Start_Date": "2019-05-27",
+    "End_Date": "Current",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 420,
+    "State_Name": "Tamil_Nadu",
+    "Name": "Dr. Kalaignar M. Karunanidhi",
+    "Start_Date": "2006-05-13",
+    "End_Date": "2011-05-15",
+    "Party": "DMK",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 421,
+    "State_Name": "Tamil_Nadu",
+    "Name": "Dr. Selvi J Jayalalithaa",
+    "Start_Date": "2011-05-16",
+    "End_Date": "2014-09-27",
+    "Party": "ADMK",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 422,
+    "State_Name": "Tamil_Nadu",
+    "Name": "Thiru O. Panneerselvam",
+    "Start_Date": "2014-09-29",
+    "End_Date": "2015-05-22",
+    "Party": "ADMK",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 423,
+    "State_Name": "Tamil_Nadu",
+    "Name": "Dr. Selvi J Jayalalithaa",
+    "Start_Date": "2015-05-23",
+    "End_Date": "2016-05-19",
+    "Party": "ADMK",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 424,
+    "State_Name": "Tamil_Nadu",
+    "Name": "Dr. Selvi J Jayalalithaa",
+    "Start_Date": "2016-05-20",
+    "End_Date": "2016-12-05",
+    "Party": "ADMK",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 425,
+    "State_Name": "Tamil_Nadu",
+    "Name": "Thiru O. Panneerselvam",
+    "Start_Date": "2016-12-06",
+    "End_Date": "2017-02-15",
+    "Party": "ADMK",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 426,
+    "State_Name": "Tamil_Nadu",
+    "Name": "E. Palaniswami",
+    "Start_Date": "2017-02-16",
+    "End_Date": "2021-05-03",
+    "Party": "ADMK",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 427,
+    "State_Name": "Tamil_Nadu",
+    "Name": "Thiru M.K. Stalin",
+    "Start_Date": "2021-05-07",
+    "End_Date": "Current",
+    "Party": "DMK",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 442,
+    "State_Name": "Tripura",
+    "Name": "Manik Sarkar",
+    "Start_Date": "2003-03-04",
+    "End_Date": "2008-03-09",
+    "Party": "CPM",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 443,
+    "State_Name": "Tripura",
+    "Name": "Manik Sarkar",
+    "Start_Date": "2008-03-10",
+    "End_Date": "2013-03-01",
+    "Party": "CPM",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 444,
+    "State_Name": "Tripura",
+    "Name": "Manik Sarkar",
+    "Start_Date": "2013-03-02",
+    "End_Date": "2018-03-09",
+    "Party": "CPM",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 445,
+    "State_Name": "Tripura",
+    "Name": "Biplab Kumar Deb",
+    "Start_Date": "2018-03-09",
+    "End_Date": "Current",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 484,
+    "State_Name": "Uttar_Pradesh",
+    "Name": "Sri Mulayam Singh Yadav",
+    "Start_Date": "2003-08-29",
+    "End_Date": "2007-05-12",
+    "Party": "SP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 485,
+    "State_Name": "Uttar_Pradesh",
+    "Name": "Ms. Mayawati",
+    "Start_Date": "2007-05-13",
+    "End_Date": "2012-03-14",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 486,
+    "State_Name": "Uttar_Pradesh",
+    "Name": "Sri Akhilesh Yadav",
+    "Start_Date": "2012-03-15",
+    "End_Date": "2017-03-19",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 487,
+    "State_Name": "Uttar_Pradesh",
+    "Name": "Yogi Adityanath",
+    "Start_Date": "2017-03-19",
+    "End_Date": "2022-03-25",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 488,
+    "State_Name": "Uttar_Pradesh",
+    "Name": "Yogi Adityanath",
+    "Start_Date": "2022-03-25",
+    "End_Date": "Current",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 491,
+    "State_Name": "Uttarakhand",
+    "Name": "Shri Narayan Dutt Tiwari",
+    "Start_Date": "2002-03-02",
+    "End_Date": "2007-03-07",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 492,
+    "State_Name": "Uttarakhand",
+    "Name": "Maj.General.B.C.Khanduri",
+    "Start_Date": "2007-03-07",
+    "End_Date": "2009-06-26",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 493,
+    "State_Name": "Uttarakhand",
+    "Name": "Dr.Ramesh Pokhriyal Nishank",
+    "Start_Date": "2009-06-27",
+    "End_Date": "2011-09-10",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 494,
+    "State_Name": "Uttarakhand",
+    "Name": "Maj.General.B.C.Khanduri",
+    "Start_Date": "2011-09-11",
+    "End_Date": "2012-03-13",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 495,
+    "State_Name": "Uttarakhand",
+    "Name": "Shri Vijaya Bahuguna",
+    "Start_Date": "2012-03-13",
+    "End_Date": "2014-01-31",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 496,
+    "State_Name": "Uttarakhand",
+    "Name": "Shri Harish Rawat",
+    "Start_Date": "2014-02-01",
+    "End_Date": "2016-03-27",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 498,
+    "State_Name": "Uttarakhand",
+    "Name": "Shri Harish Rawat",
+    "Start_Date": "2016-04-21",
+    "End_Date": "2016-04-22",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 500,
+    "State_Name": "Uttarakhand",
+    "Name": "Shri Harish Rawat",
+    "Start_Date": "2016-05-11",
+    "End_Date": "2017-03-18",
+    "Party": "INC",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 501,
+    "State_Name": "Uttarakhand",
+    "Name": "Shri Trivendra Singh Rawat",
+    "Start_Date": "2017-03-18",
+    "End_Date": "2021-03-09",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 502,
+    "State_Name": "Uttarakhand",
+    "Name": "Shri Tirath Singh Rawat",
+    "Start_Date": "2021-03-10",
+    "End_Date": "2021-07-04",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 503,
+    "State_Name": "Uttarakhand",
+    "Name": "Shri Pushkar Singh Dhami",
+    "Start_Date": "2021-07-04",
+    "End_Date": "2022-03-23",
+    "Party": "BJP",
+    "Administrative_Rule": "FALSE"
+  },
+  {
+    "line": 504,
+    "State_Name": "Uttarakhand",
+    "Name": "Shri Pushkar Singh Dhami",
+    "Start_Date": "2022-03-23",
+    "End_Date": "Current",
+    "Party": "",
+    "Administrative_Rule": "FALSE"
+  }
+]

@@ -1,4 +1,4 @@
-const rosterSource = 'https://www.pmindia.gov.in/en/news_updates/portfolios-of-the-union-council-of-ministers-2/';
+const rosterSource = 'https://cabsec.gov.in/about-us/council-of-ministers';
 const scrollSource = 'https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad';
 
 const rows = [
@@ -60,7 +60,7 @@ export const ministers = rows.map(([id, name, portfolio], index) => ({
   contextEducation: contextualEducation[id]?.[0] || null,
   contextStudyCountries: contextualEducation[id]?.[1] || []
 }));
-export const roster = { asOf: '2026-07-25', source: rosterSource, ministers };
+export const roster = { asOf: '2026-11-30', source: rosterSource, ministers };
 
 export const profiles = [
   {

@@ -1,4 +1,5 @@
-import { roster, profiles } from '../roster.js';
+import { roster } from '../roster.js';
+import { leaders, allProfiles } from '../leaders.js';
 
 export function GET() {
   const publicRoster = {
@@ -11,7 +12,7 @@ export function GET() {
       contextEducation, contextStudyCountries
     }))
   };
-  const publicProfiles = profiles.map(({
+  const publicProfiles = allProfiles.map(({
     ministerId, person, relation, relationSource, education,
     educationSource, studyCountries
   }) => ({
@@ -19,7 +20,7 @@ export function GET() {
     educationSource, studyCountries
   }));
   return Response.json(
-    { roster: publicRoster, profiles: publicProfiles },
+    { roster: publicRoster, leaders, profiles: publicProfiles },
     { headers: { 'cache-control': 'public, s-maxage=300' } }
   );
 }
