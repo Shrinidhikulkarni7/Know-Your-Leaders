@@ -1,0 +1,314 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Public Record India home" [ref=e4] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=e5]: प्र
+        - generic [ref=e6]:
+          - text: PUBLIC RECORD
+          - generic [ref=e7]: INDIA
+      - navigation "Main navigation" [ref=e8]:
+        - link "Directory" [ref=e9] [cursor=pointer]:
+          - /url: "#directory"
+        - link "How it works" [ref=e10] [cursor=pointer]:
+          - /url: "#method"
+        - button "Review queue" [ref=e11] [cursor=pointer]
+  - main [ref=e12]:
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - generic [ref=e16]: A SOURCE-LED CIVIC FORUM
+        - heading [level=1] [ref=e18]:
+          - text: Public lives.
+          - emphasis [ref=e19]: Publicly sourced
+          - text: facts.
+        - paragraph [ref=e20]: "A place to examine what reliable public records actually say about the adult children of India's Union Cabinet ministers: education, foreign settlement, and citizenship."
+        - generic [ref=e21]:
+          - link "Explore the directory" [ref=e22] [cursor=pointer]:
+            - /url: "#directory"
+          - button "Submit a source" [ref=e23] [cursor=pointer]
+        - paragraph [ref=e24]: No assumptions from a foreign degree, job, or visa. Every published claim should have a source.
+      - complementary "Directory summary" [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]: THE DIRECTORY
+          - generic [ref=e28]: LOCAL PREVIEW
+        - generic [ref=e29]: "30"
+        - generic [ref=e30]: Union leaders listed
+        - generic [ref=e32]:
+          - generic [ref=e33]: Documented adult profiles
+          - strong [ref=e34]: "23"
+        - generic [ref=e35]:
+          - generic [ref=e36]: Roster source
+          - strong [ref=e37]: PMO
+        - generic [ref=e38]:
+          - text: Roster dated
+          - strong [ref=e39]: 25 JUL 2026
+    - generic [ref=e41]:
+      - generic [ref=e42]: i
+      - paragraph [ref=e43]:
+        - strong [ref=e44]: Read the gaps correctly.
+        - text: “Not verified” means this site has no source-backed claim. It does not mean a minister has no children, or that the answer is “no.”
+    - generic [ref=e45]:
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - generic [ref=e48]: THE DIRECTORY
+          - heading "Follow the record." [level=2] [ref=e50]
+          - paragraph [ref=e51]: Compare each cited adult profile across education, study country, reported residence, and citizenship. Select a minister for full sources and discussion.
+        - link "View official roster" [ref=e52] [cursor=pointer]:
+          - /url: https://www.pmindia.gov.in/en/news_updates/portfolios-of-the-union-council-of-ministers-2/
+          - text: View official roster ↗
+      - generic "Directory coverage" [ref=e53]:
+        - generic [ref=e54]:
+          - strong [ref=e55]: "30"
+          - generic [ref=e56]: ministers
+        - generic [ref=e57]:
+          - strong [ref=e58]: "23"
+          - generic [ref=e59]: adult profiles
+        - generic [ref=e60]:
+          - strong [ref=e61]: "15"
+          - generic [ref=e62]: without a sourced adult profile
+        - generic [ref=e63]:
+          - strong [ref=e64]: "2"
+          - generic [ref=e65]: reported foreign residences
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [aria-hidden] [ref=e68]: ⌕
+          - searchbox "Search directory" [ref=e69]
+        - generic "Filter records" [ref=e70]:
+          - button "All records" [ref=e71] [cursor=pointer]
+          - button "Adult profiles" [ref=e72] [cursor=pointer]
+          - button "Research gaps" [ref=e73] [cursor=pointer]
+        - generic [ref=e74]:
+          - text: Study country
+          - combobox "Filter by study country" [ref=e75]:
+            - option "All countries"
+            - option "India"
+            - option "United Kingdom" [selected]
+            - option "United States"
+            - option "Not verified"
+      - status [ref=e76]: 7 records shown · 6 ministers
+      - table "Source-backed education, residence and citizenship records for children of Union Cabinet ministers" [ref=e78]:
+        - caption [ref=e79]: Source-backed education, residence and citizenship records for children of Union Cabinet ministers
+        - rowgroup [ref=e80]:
+          - row [ref=e81]:
+            - columnheader "Minister" [ref=e82]
+            - columnheader "Adult child / family context" [ref=e83]
+            - columnheader "Education" [ref=e84]
+            - columnheader "Study country" [ref=e85]
+            - columnheader "Reported residence" [ref=e86]
+            - columnheader "Foreign citizenship" [ref=e87]
+            - columnheader "Sources" [ref=e88]
+        - rowgroup [ref=e89]:
+          - row [ref=e90]:
+            - cell "Show details for Raj Nath Singh Defence" [ref=e91]:
+              - button "Show details for Raj Nath Singh" [ref=e92] [cursor=pointer]: Raj Nath Singh
+              - generic [ref=e93]: Defence
+            - cell "Neeraj Singh Adult son" [ref=e94]:
+              - strong [ref=e95]: Neeraj Singh
+              - generic [ref=e96]: Adult son
+            - cell "University of Leeds, United Kingdom (MBA)" [ref=e97]
+            - cell "United Kingdom" [ref=e98]
+            - cell "Not verified" [ref=e99]
+            - cell "Not verified" [ref=e100]
+            - cell [ref=e101]:
+              - link "Education ↗" [ref=e102] [cursor=pointer]:
+                - /url: https://theprint.in/india/modi-govt-ministers-prefer-oxford-harvard-for-their-childrens-education-and-not-iit-iim/369180/
+              - link "Relationship ↗" [ref=e103] [cursor=pointer]:
+                - /url: https://timesofindia.indiatimes.com/city/lucknow/neeraj-gets-organisational-berth-after-toiling-for-24-years-as-a-karyakarta/articleshow/132002941.cms
+          - row [ref=e104]:
+            - cell "Show details for Jagat Prakash Nadda Health and Family Welfare; Chemicals and Fertilizers" [ref=e105]:
+              - button "Show details for Jagat Prakash Nadda" [ref=e106] [cursor=pointer]: Jagat Prakash Nadda
+              - generic [ref=e107]: Health and Family Welfare; Chemicals and Fertilizers
+            - cell "Harish Nadda Adult son" [ref=e108]:
+              - strong [ref=e109]: Harish Nadda
+              - generic [ref=e110]: Adult son
+            - cell "University of London, United Kingdom (law; master’s reported in 2019)" [ref=e111]
+            - cell "United Kingdom" [ref=e112]
+            - cell "Not verified" [ref=e113]
+            - cell "Not verified" [ref=e114]
+            - cell [ref=e115]:
+              - link "Education ↗" [ref=e116] [cursor=pointer]:
+                - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+              - link "Relationship ↗" [ref=e117] [cursor=pointer]:
+                - /url: https://indianexpress.com/article/political-pulse/rebel-cloud-over-j-p-naddas-turf-in-himachal-here-comes-the-son-8251448/lite/
+          - row [ref=e118]:
+            - cell "Show details for Piyush Goyal Commerce and Industry" [ref=e119]:
+              - button "Show details for Piyush Goyal" [ref=e120] [cursor=pointer]: Piyush Goyal
+              - generic [ref=e121]: Commerce and Industry
+            - cell "Radhika Goyal Adult daughter" [ref=e122]:
+              - strong [ref=e123]: Radhika Goyal
+              - generic [ref=e124]: Adult daughter
+            - cell "University of Oxford, United Kingdom (BA and MSc); doctoral study at UC San Diego, United States" [ref=e125]
+            - cell "United Kingdom · United States" [ref=e126]
+            - cell "Not verified" [ref=e127]
+            - cell "Not verified" [ref=e128]
+            - cell [ref=e129]:
+              - link "Education ↗" [ref=e130] [cursor=pointer]:
+                - /url: https://quote.ucsd.edu/southasia/people/graduate-students/
+              - link "Relationship ↗" [ref=e131] [cursor=pointer]:
+                - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+          - row [ref=e132]:
+            - cell "Show details for Ashwini Vaishnaw Railways; Information and Broadcasting; Electronics and IT" [ref=e133]:
+              - button "Show details for Ashwini Vaishnaw" [ref=e134] [cursor=pointer]: Ashwini Vaishnaw
+              - generic [ref=e135]: Railways; Information and Broadcasting; Electronics and IT
+            - cell "Tanya Vaishnav Adult daughter" [ref=e136]:
+              - strong [ref=e137]: Tanya Vaishnav
+              - generic [ref=e138]: Adult daughter
+            - cell "Studied in the United Kingdom; institution not named in the cited report" [ref=e139]
+            - cell "United Kingdom" [ref=e140]
+            - cell "Not verified" [ref=e141]
+            - cell "Not verified" [ref=e142]
+            - cell [ref=e143]:
+              - link "Education ↗" [ref=e144] [cursor=pointer]:
+                - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+              - link "Relationship ↗" [ref=e145] [cursor=pointer]:
+                - /url: https://www.pmindia.gov.in/wp-content/uploads/2021/09/Shri-Ashwini-Vaishnaw_1.pdf
+          - row [ref=e146]:
+            - cell "Show details for Ashwini Vaishnaw Railways; Information and Broadcasting; Electronics and IT" [ref=e147]:
+              - button "Show details for Ashwini Vaishnaw" [ref=e148] [cursor=pointer]: Ashwini Vaishnaw
+              - generic [ref=e149]: Railways; Information and Broadcasting; Electronics and IT
+            - cell "Rahul Vaishnav Adult son" [ref=e150]:
+              - strong [ref=e151]: Rahul Vaishnav
+              - generic [ref=e152]: Adult son
+            - cell "Studied in the United Kingdom; institution not named in the cited report" [ref=e153]
+            - cell "United Kingdom" [ref=e154]
+            - cell "Not verified" [ref=e155]
+            - cell "Not verified" [ref=e156]
+            - cell [ref=e157]:
+              - link "Education ↗" [ref=e158] [cursor=pointer]:
+                - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+              - link "Relationship ↗" [ref=e159] [cursor=pointer]:
+                - /url: https://www.pmindia.gov.in/wp-content/uploads/2021/09/Shri-Ashwini-Vaishnaw_1.pdf
+          - row [ref=e160]:
+            - cell "Show details for Gajendra Singh Shekhawat Culture; Tourism" [ref=e161]:
+              - button "Show details for Gajendra Singh Shekhawat" [ref=e162] [cursor=pointer]: Gajendra Singh Shekhawat
+              - generic [ref=e163]: Culture; Tourism
+            - cell "Suhasini Shekhawat Adult daughter" [ref=e164]:
+              - strong [ref=e165]: Suhasini Shekhawat
+              - generic [ref=e166]: Adult daughter
+            - cell "University of Oxford, United Kingdom (diploma in advanced leadership)" [ref=e167]
+            - cell "United Kingdom" [ref=e168]
+            - cell "Not verified" [ref=e169]
+            - cell "Not verified" [ref=e170]
+            - cell [ref=e171]:
+              - link "Education ↗" [ref=e172] [cursor=pointer]:
+                - /url: https://www.easternmirrornagaland.com/gajendra-singh-shekhawats-daughter-creates-record
+          - row [ref=e173]:
+            - cell "Show details for Hardeep Singh Puri Petroleum and Natural Gas" [ref=e174]:
+              - button "Show details for Hardeep Singh Puri" [ref=e175] [cursor=pointer]: Hardeep Singh Puri
+              - generic [ref=e176]: Petroleum and Natural Gas
+            - cell "Tilottama Puri Adult daughter" [ref=e177]:
+              - strong [ref=e178]: Tilottama Puri
+              - generic [ref=e179]: Adult daughter
+            - cell "University of Warwick (LLB); University College London (LLM), United Kingdom" [ref=e180]
+            - cell "United Kingdom" [ref=e181]
+            - cell "Not verified" [ref=e182]
+            - cell "Not verified" [ref=e183]
+            - cell [ref=e184]:
+              - link "Education ↗" [ref=e185] [cursor=pointer]:
+                - /url: https://static1.squarespace.com/static/547e1c72e4b02f3861ce8af3/t/5a8b95959140b7effc568f76/1519097238351/NGOCSD-NY%2B2-28-18%2BPhotos%2B%26%2BBios%2B-%2BA2a.pdf
+              - link "Relationship ↗" [ref=e186] [cursor=pointer]:
+                - /url: https://timesofindia.indiatimes.com/education/web-stories/10-politicians-whose-children-pursued-higher-education-abroad/photostory/114432729.cms
+      - generic [ref=e187]: “Not verified” means no source-backed claim is published here. A degree or job abroad does not establish residence or citizenship. Source review updated 1 Dec 2026.
+      - generic [ref=e189]:
+        - generic [ref=e190]:
+          - generic [ref=e191]: SELECTED MINISTER
+          - heading "Record & discussion" [level=2] [ref=e193]
+        - generic [ref=e194]: Use the table above to switch records
+      - generic [ref=e195]:
+        - generic [ref=e196]:
+          - generic [ref=e197]:
+            - generic [ref=e198]: Cabinet Minister
+            - heading "S. Jaishankar" [level=3] [ref=e199]
+            - paragraph [ref=e200]: Minister of External Affairs
+          - generic [ref=e201]: SJ
+        - generic [ref=e202]:
+          - generic [ref=e203]:
+            - generic [ref=e204]: Adult profiles
+            - strong [ref=e205]: "2"
+          - generic [ref=e206]:
+            - generic [ref=e207]: Education records
+            - strong [ref=e208]: "2"
+          - generic [ref=e209]:
+            - generic [ref=e210]: Reported abroad residence
+            - strong [ref=e211]: "0"
+        - generic [ref=e212]:
+          - heading "Publicly documented profiles" [level=4] [ref=e213]
+          - button "Submit a source" [ref=e214] [cursor=pointer]
+        - article [ref=e215]:
+          - generic [ref=e216]:
+            - strong [ref=e217]: Dhruva Jaishankar
+            - generic [ref=e218]: SOURCE CHECKED
+          - paragraph [ref=e219]: Adult son
+          - generic [ref=e220]:
+            - generic [ref=e221]:
+              - generic [ref=e222]: Education
+              - generic [ref=e223]: Macalester College (BA); Georgetown University (MA)
+            - generic [ref=e224]:
+              - generic [ref=e225]: Study country
+              - generic [ref=e226]: United States
+            - generic [ref=e227]:
+              - generic [ref=e228]: Reported residence
+              - generic [ref=e229]: Not verified
+            - generic [ref=e230]:
+              - generic [ref=e231]: Foreign citizenship
+              - generic [ref=e232]: Not verified
+          - paragraph [ref=e233]: He described himself as an Indian citizen in 2025 congressional testimony. His Washington-based role does not establish where he is settled.
+          - generic [ref=e234]:
+            - link "Education source ↗" [ref=e235] [cursor=pointer]:
+              - /url: https://docs.house.gov/meetings/FA/FA19/20251210/118737/HHRG-119-FA19-Bio-JaishankarD-20251210.pdf
+            - link "Relationship source ↗" [ref=e236] [cursor=pointer]:
+              - /url: https://docs.house.gov/meetings/FA/FA19/20251210/118737/HHRG-119-FA19-Wstate-JaishankarD-20251210.pdf
+        - article [ref=e237]:
+          - generic [ref=e238]:
+            - strong [ref=e239]: Arjun Jaishankar
+            - generic [ref=e240]: SOURCE CHECKED
+          - paragraph [ref=e241]: Adult son
+          - generic [ref=e242]:
+            - generic [ref=e243]:
+              - generic [ref=e244]: Education
+              - generic [ref=e245]: New York University, United States (BA, 2021)
+            - generic [ref=e246]:
+              - generic [ref=e247]: Study country
+              - generic [ref=e248]: United States
+            - generic [ref=e249]:
+              - generic [ref=e250]: Reported residence
+              - generic [ref=e251]: Not verified
+            - generic [ref=e252]:
+              - generic [ref=e253]: Foreign citizenship
+              - generic [ref=e254]: Not verified
+          - paragraph [ref=e255]: Scroll reports a completed degree. No foreign settlement or citizenship is established.
+          - generic [ref=e256]:
+            - link "Education source ↗" [ref=e257] [cursor=pointer]:
+              - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+            - link "Relationship source ↗" [ref=e258] [cursor=pointer]:
+              - /url: https://societyachievers.com/external-affairs-minister-s-jaishankar-is-navigating-tricky-waters-and-making-india-proud/
+        - generic [ref=e259]:
+          - heading "Public discussion" [level=4] [ref=e260]
+          - paragraph [ref=e261]: No reviewed comments yet. Add a question or correction for review.
+          - generic [ref=e262]:
+            - textbox "Your name (optional)" [ref=e263]
+            - textbox "Ask a question or suggest a correction" [ref=e264]
+            - button "Post for review" [ref=e265] [cursor=pointer]
+          - status [ref=e266]
+    - generic [ref=e268]:
+      - generic [ref=e269]: OUR METHOD
+      - heading "Evidence before assertion." [level=2] [ref=e271]
+      - generic [ref=e272]:
+        - article [ref=e273]:
+          - text: "01"
+          - heading "Start with public sources" [level=3] [ref=e274]
+          - paragraph [ref=e275]: We link to the official record, an institution, first-person statement, or reputable reporting for every published profile fact. Source searches are targeted, not exhaustive.
+        - article [ref=e276]:
+          - text: "02"
+          - heading "Keep categories distinct" [level=3] [ref=e277]
+          - paragraph [ref=e278]: Education abroad does not prove residence. A job abroad does not prove settlement. Citizenship needs its own evidence.
+        - article [ref=e279]:
+          - text: "03"
+          - heading "Review before publishing" [level=3] [ref=e280]
+          - paragraph [ref=e281]: Sources and comments enter a moderation queue. We exclude minors, private addresses, contact details, live whereabouts, and rumours.
+  - contentinfo [ref=e282]:
+    - generic [ref=e283]:
+      - generic [ref=e284]:
+        - strong [ref=e285]: PUBLIC RECORD INDIA
+        - paragraph [ref=e286]: A local prototype for verifiable civic discussion.
+      - paragraph [ref=e287]: Sources are linked at the point of each claim.Corrections are welcome through “Submit a source.”

@@ -1,0 +1,697 @@
+- generic [active] [ref=e288]:
+  - banner [ref=e289]:
+    - generic [ref=e290]:
+      - link "Public Record India directory" [ref=e291] [cursor=pointer]:
+        - /url: "#directory"
+        - text: PUBLIC RECORD INDIA
+      - navigation "Main navigation" [ref=e292]:
+        - link "Directory" [ref=e293] [cursor=pointer]:
+          - /url: "#directory"
+        - link "Method" [ref=e294] [cursor=pointer]:
+          - /url: "#method"
+        - button "Review queue" [ref=e295] [cursor=pointer]
+      - button "Submit a source" [ref=e296] [cursor=pointer]
+  - main [ref=e297]:
+    - generic [ref=e298]:
+      - generic [ref=e299]:
+        - generic [ref=e300]:
+          - heading "The public record, clearly sourced." [level=1] [ref=e301]
+          - paragraph [ref=e302]: A source-led directory of adult children of India’s Prime Minister and Union Cabinet ministers.
+        - link "Official Cabinet roster" [ref=e303] [cursor=pointer]:
+          - /url: https://www.pmindia.gov.in/en/news_updates/portfolios-of-the-union-council-of-ministers-2/
+          - text: Official Cabinet roster ↗
+      - generic "Directory coverage" [ref=e304]:
+        - generic [ref=e305]:
+          - strong [ref=e306]: "30"
+          - text: ministers
+        - generic [ref=e307]:
+          - strong [ref=e308]: "23"
+          - text: sourced adult profiles
+        - generic [ref=e309]:
+          - strong [ref=e310]: "2"
+          - text: reported foreign residences
+        - generic [ref=e311]: No foreign citizenship claim verified
+      - generic [ref=e312]:
+        - region "Cabinet records" [ref=e313]:
+          - generic [ref=e314]:
+            - searchbox "Search directory" [ref=e319]
+            - generic "Filter records" [ref=e320]:
+              - button "All records" [ref=e321] [cursor=pointer]
+              - button "Adult profiles" [ref=e322] [cursor=pointer]
+              - button "Research gaps" [ref=e323] [cursor=pointer]
+            - generic [ref=e324]:
+              - generic [ref=e325]: Study country
+              - combobox "Filter by study country" [ref=e326]:
+                - option "All countries" [selected]
+                - option "India"
+                - option "United Kingdom"
+                - option "United States"
+                - option "Not verified"
+          - generic [ref=e327]:
+            - heading "Directory" [level=2] [ref=e328]
+            - status [ref=e329]: 38 records · 30 ministers
+          - region "Scrollable directory table" [ref=e330]:
+            - table "Source-backed education, residence and citizenship records for children of Union Cabinet ministers" [ref=e331]:
+              - caption [ref=e332]: Source-backed education, residence and citizenship records for children of Union Cabinet ministers
+              - rowgroup [ref=e333]:
+                - row [ref=e334]:
+                  - columnheader "Minister" [ref=e335]
+                  - columnheader "Adult child / context" [ref=e336]
+                  - columnheader "Education" [ref=e337]
+                  - columnheader "Study country" [ref=e338]
+                  - columnheader "Reported residence" [ref=e339]
+                  - columnheader "Foreign citizenship" [ref=e340]
+                  - columnheader "Sources" [ref=e341]
+              - rowgroup [ref=e342]:
+                - row [ref=e343]:
+                  - cell "Show record for S. Jaishankar and Dhruva Jaishankar External Affairs" [ref=e344]:
+                    - button "Show record for S. Jaishankar and Dhruva Jaishankar" [ref=e345] [cursor=pointer]: S. Jaishankar
+                    - generic [ref=e346]: External Affairs
+                  - cell "Dhruva Jaishankar Adult son" [ref=e347]:
+                    - button "Dhruva Jaishankar" [ref=e348] [cursor=pointer]
+                    - generic [ref=e349]: Adult son
+                  - cell "Macalester College (BA); Georgetown University (MA)" [ref=e350]
+                  - cell "United States" [ref=e352]
+                  - cell "Not verified" [ref=e353]
+                  - cell "Not verified" [ref=e354]
+                  - cell [ref=e355]:
+                    - link "Education" [ref=e356] [cursor=pointer]:
+                      - /url: https://docs.house.gov/meetings/FA/FA19/20251210/118737/HHRG-119-FA19-Bio-JaishankarD-20251210.pdf
+                    - link "Relationship" [ref=e357] [cursor=pointer]:
+                      - /url: https://docs.house.gov/meetings/FA/FA19/20251210/118737/HHRG-119-FA19-Wstate-JaishankarD-20251210.pdf
+                - row [ref=e358]:
+                  - cell "Show record for S. Jaishankar and Arjun Jaishankar External Affairs" [ref=e359]:
+                    - button "Show record for S. Jaishankar and Arjun Jaishankar" [ref=e360] [cursor=pointer]: S. Jaishankar
+                    - generic [ref=e361]: External Affairs
+                  - cell "Arjun Jaishankar Adult son" [ref=e362]:
+                    - button "Arjun Jaishankar" [ref=e363] [cursor=pointer]
+                    - generic [ref=e364]: Adult son
+                  - cell "New York University, United States (BA, 2021)" [ref=e365]
+                  - cell "United States" [ref=e367]
+                  - cell "Not verified" [ref=e368]
+                  - cell "Not verified" [ref=e369]
+                  - cell [ref=e370]:
+                    - link "Education" [ref=e371] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                    - link "Relationship" [ref=e372] [cursor=pointer]:
+                      - /url: https://societyachievers.com/external-affairs-minister-s-jaishankar-is-navigating-tricky-waters-and-making-india-proud/
+                - row [ref=e373]:
+                  - cell "Show record for Raj Nath Singh and Pankaj Singh Defence" [ref=e374]:
+                    - button "Show record for Raj Nath Singh and Pankaj Singh" [ref=e375] [cursor=pointer]: Raj Nath Singh
+                    - generic [ref=e376]: Defence
+                  - cell "Pankaj Singh Adult son" [ref=e377]:
+                    - button "Pankaj Singh" [ref=e378] [cursor=pointer]
+                    - generic [ref=e379]: Adult son
+                  - cell "Dyal Singh College, University of Delhi (BCom); Amity University Noida (postgraduate diploma in management)" [ref=e380]
+                  - cell "India" [ref=e382]
+                  - cell "Not verified" [ref=e383]
+                  - cell "Not verified" [ref=e384]
+                  - cell [ref=e385]:
+                    - link "Education" [ref=e386] [cursor=pointer]:
+                      - /url: https://ndtv.in/india/up-election-rajnath-singhs-son-pankaj-singh-contest-election-from-noida-read-profile-here-2729860
+                    - link "Relationship" [ref=e387] [cursor=pointer]:
+                      - /url: https://indianexpress.com/article/political-pulse/rajnath-tied-up-lucknow-vote-in-son-pankajs-hands/
+                - row [ref=e388]:
+                  - cell "Show record for Raj Nath Singh and Neeraj Singh Defence" [ref=e389]:
+                    - button "Show record for Raj Nath Singh and Neeraj Singh" [ref=e390] [cursor=pointer]: Raj Nath Singh
+                    - generic [ref=e391]: Defence
+                  - cell "Neeraj Singh Adult son" [ref=e392]:
+                    - button "Neeraj Singh" [ref=e393] [cursor=pointer]
+                    - generic [ref=e394]: Adult son
+                  - cell "University of Leeds, United Kingdom (MBA)" [ref=e395]
+                  - cell "United Kingdom" [ref=e397]
+                  - cell "Not verified" [ref=e398]
+                  - cell "Not verified" [ref=e399]
+                  - cell [ref=e400]:
+                    - link "Education" [ref=e401] [cursor=pointer]:
+                      - /url: https://theprint.in/india/modi-govt-ministers-prefer-oxford-harvard-for-their-childrens-education-and-not-iit-iim/369180/
+                    - link "Relationship" [ref=e402] [cursor=pointer]:
+                      - /url: https://timesofindia.indiatimes.com/city/lucknow/neeraj-gets-organisational-berth-after-toiling-for-24-years-as-a-karyakarta/articleshow/132002941.cms
+                - row [ref=e403]:
+                  - cell "Show record for G. Kishan Reddy Coal; Mines" [ref=e404]:
+                    - button "Show record for G. Kishan Reddy" [ref=e405] [cursor=pointer]: G. Kishan Reddy
+                    - generic [ref=e406]: Coal; Mines
+                  - cell "Research gap His official biography names daughter Vaishnavi and son Tanmai and says they were pursuing higher studies in 2024; institutions and countries are not stated" [ref=e407]:
+                    - generic [ref=e408]: Research gap
+                    - generic [ref=e409]: His official biography names daughter Vaishnavi and son Tanmai and says they were pursuing higher studies in 2024; institutions and countries are not stated
+                  - 'cell "Vaishnavi and Tanmai: pursuing higher studies in 2024; institutions not stated" [ref=e410]'
+                  - cell "Not verified" [ref=e412]
+                  - cell "Not verified" [ref=e413]
+                  - cell "Not verified" [ref=e414]
+                  - cell [ref=e415]:
+                    - link "Family context" [ref=e416] [cursor=pointer]:
+                      - /url: https://www.gkishanreddy.com/pdf/gkr-2024.pdf#page=1
+                - row [ref=e417]:
+                  - cell "Show record for Amit Shah and Jay Shah Home Affairs; Cooperation" [ref=e418]:
+                    - button "Show record for Amit Shah and Jay Shah" [ref=e419] [cursor=pointer]: Amit Shah
+                    - generic [ref=e420]: Home Affairs; Cooperation
+                  - cell "Jay Shah Adult son" [ref=e421]:
+                    - button "Jay Shah" [ref=e422] [cursor=pointer]
+                    - generic [ref=e423]: Adult son
+                  - cell "Nirma University, Gujarat (Bachelor of Technology)" [ref=e424]
+                  - cell "India" [ref=e426]
+                  - cell "Not verified" [ref=e427]
+                  - cell "Not verified" [ref=e428]
+                  - cell [ref=e429]:
+                    - link "Education" [ref=e430] [cursor=pointer]:
+                      - /url: https://indianexpress.com/article/india/amit-shah-son-sues-website-for-defamation-4882659/lite/
+                - row [ref=e431]:
+                  - cell "Show record for Jyotiraditya M. Scindia and Mahanaaryaman Scindia Communications; Development of North Eastern Region" [ref=e432]:
+                    - button "Show record for Jyotiraditya M. Scindia and Mahanaaryaman Scindia" [ref=e433] [cursor=pointer]: Jyotiraditya M. Scindia
+                    - generic [ref=e434]: Communications; Development of North Eastern Region
+                  - cell "Mahanaaryaman Scindia Adult son" [ref=e435]:
+                    - button "Mahanaaryaman Scindia" [ref=e436] [cursor=pointer]
+                    - generic [ref=e437]: Adult son
+                  - cell "Yale University (Political Science and Government)" [ref=e438]
+                  - cell "United States" [ref=e440]
+                  - cell "Not verified" [ref=e441]
+                  - cell "Not verified" [ref=e442]
+                  - cell [ref=e443]:
+                    - link "Education" [ref=e444] [cursor=pointer]:
+                      - /url: https://indianexpress.com/article/political-pulse/another-scindia-pads-up-mahanaaryaman-youngest-chief-mp-cricket-association-10225892/
+                - row [ref=e445]:
+                  - cell "Show record for Jyotiraditya M. Scindia and Ananya Raje Scindia Communications; Development of North Eastern Region" [ref=e446]:
+                    - button "Show record for Jyotiraditya M. Scindia and Ananya Raje Scindia" [ref=e447] [cursor=pointer]: Jyotiraditya M. Scindia
+                    - generic [ref=e448]: Communications; Development of North Eastern Region
+                  - cell "Ananya Raje Scindia Adult daughter" [ref=e449]:
+                    - button "Ananya Raje Scindia" [ref=e450] [cursor=pointer]
+                    - generic [ref=e451]: Adult daughter
+                  - cell "Rhode Island School of Design, United States (BFA, 2024)" [ref=e452]
+                  - cell "United States" [ref=e454]
+                  - cell "United States" [ref=e455]
+                  - cell "Not verified" [ref=e456]
+                  - cell [ref=e457]:
+                    - link "Education" [ref=e458] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                    - link "Relationship" [ref=e459] [cursor=pointer]:
+                      - /url: https://www.financialexpress.com/life/lifestyle-meet-ananya-raje-scindia-the-princess-of-gwalior-and-daughter-of-jyotiraditya-scindia-and-princess-of-baroda-priyadarshini-raje-scindia-know-about-her-lifestyle-and-more-3247019/
+                    - link "Residence" [ref=e460] [cursor=pointer]:
+                      - /url: https://www.808misc.com/
+                - row [ref=e461]:
+                  - cell "Show record for Piyush Goyal and Dhruv Goyal Commerce and Industry" [ref=e462]:
+                    - button "Show record for Piyush Goyal and Dhruv Goyal" [ref=e463] [cursor=pointer]: Piyush Goyal
+                    - generic [ref=e464]: Commerce and Industry
+                  - cell "Dhruv Goyal Adult son" [ref=e465]:
+                    - button "Dhruv Goyal" [ref=e466] [cursor=pointer]
+                    - generic [ref=e467]: Adult son
+                  - cell "Harvard College (economics); Harvard Business School (MBA), United States" [ref=e468]
+                  - cell "United States" [ref=e470]
+                  - cell "Not verified" [ref=e471]
+                  - cell "Not verified" [ref=e472]
+                  - cell [ref=e473]:
+                    - link "Education" [ref=e474] [cursor=pointer]:
+                      - /url: https://fourlioncapital.com/team/
+                    - link "Relationship" [ref=e475] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                - row [ref=e476]:
+                  - cell "Show record for Piyush Goyal and Radhika Goyal Commerce and Industry" [ref=e477]:
+                    - button "Show record for Piyush Goyal and Radhika Goyal" [ref=e478] [cursor=pointer]: Piyush Goyal
+                    - generic [ref=e479]: Commerce and Industry
+                  - cell "Radhika Goyal Adult daughter" [ref=e480]:
+                    - button "Radhika Goyal" [ref=e481] [cursor=pointer]
+                    - generic [ref=e482]: Adult daughter
+                  - cell "University of Oxford, United Kingdom (BA and MSc); doctoral study at UC San Diego, United States" [ref=e483]
+                  - cell "United Kingdom, United States" [ref=e485]
+                  - cell "Not verified" [ref=e486]
+                  - cell "Not verified" [ref=e487]
+                  - cell [ref=e488]:
+                    - link "Education" [ref=e489] [cursor=pointer]:
+                      - /url: https://quote.ucsd.edu/southasia/people/graduate-students/
+                    - link "Relationship" [ref=e490] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                - row [ref=e491]:
+                  - cell "Show record for Narendra Modi Prime Minister" [ref=e492]:
+                    - button "Show record for Narendra Modi" [ref=e493] [cursor=pointer]: Narendra Modi
+                    - generic [ref=e494]: Prime Minister
+                  - cell "No children reported CFR profile lists no children" [ref=e495]:
+                    - generic [ref=e496]: No children reported
+                    - generic [ref=e497]: CFR profile lists no children
+                  - cell "Not verified" [ref=e498]
+                  - cell "Not verified" [ref=e499]
+                  - cell "Not verified" [ref=e500]
+                  - cell "Not verified" [ref=e501]
+                  - cell [ref=e502]:
+                    - link "Family context" [ref=e503] [cursor=pointer]:
+                      - /url: https://www.cfr.org/articles/hello-narendra-modi-prime-minister-india
+                - row [ref=e504]:
+                  - cell "Show record for Nitin Jairam Gadkari and Sarang Gadkari Road Transport and Highways" [ref=e505]:
+                    - button "Show record for Nitin Jairam Gadkari and Sarang Gadkari" [ref=e506] [cursor=pointer]: Nitin Jairam Gadkari
+                    - generic [ref=e507]: Road Transport and Highways
+                  - cell "Sarang Gadkari Adult son" [ref=e508]:
+                    - button "Sarang Gadkari" [ref=e509] [cursor=pointer]
+                    - generic [ref=e510]: Adult son
+                  - cell "G. H. Raisoni College of Engineering (bachelor’s in civil engineering)" [ref=e511]
+                  - cell "India" [ref=e513]
+                  - cell "Not verified" [ref=e514]
+                  - cell "Not verified" [ref=e515]
+                  - cell [ref=e516]:
+                    - link "Education" [ref=e517] [cursor=pointer]:
+                      - /url: https://www.manasindustry.com/pdf/AGM_Notice_2020.PDF
+                    - link "Relationship" [ref=e518] [cursor=pointer]:
+                      - /url: https://indianexpress.com/article/india/latest-news/gadkaris-younger-son-sarang-weds-in-lowkey-affair/
+                - row [ref=e519]:
+                  - cell "Show record for Nitin Jairam Gadkari and Nikhil Gadkari Road Transport and Highways" [ref=e520]:
+                    - button "Show record for Nitin Jairam Gadkari and Nikhil Gadkari" [ref=e521] [cursor=pointer]: Nitin Jairam Gadkari
+                    - generic [ref=e522]: Road Transport and Highways
+                  - cell "Nikhil Gadkari Adult son" [ref=e523]:
+                    - button "Nikhil Gadkari" [ref=e524] [cursor=pointer]
+                    - generic [ref=e525]: Adult son
+                  - cell "MBA; institution not specified in the cited company report" [ref=e526]
+                  - cell "Not verified" [ref=e528]
+                  - cell "Not verified" [ref=e529]
+                  - cell "Not verified" [ref=e530]
+                  - cell [ref=e531]:
+                    - link "Education" [ref=e532] [cursor=pointer]:
+                      - /url: https://financialfilings.com/filings/cian-agro-industries-infrastructure-limited/annual-report/2023/46300038/
+                    - link "Relationship" [ref=e533] [cursor=pointer]:
+                      - /url: https://indianexpress.com/article/india/for-wedding-of-nitin-gadkaris-daughter-50-chartered-flights-to-ferry-guests-to-nagpur/lite/
+                - row [ref=e534]:
+                  - cell "Show record for Jagat Prakash Nadda and Harish Nadda Health and Family Welfare; Chemicals and Fertilizers" [ref=e535]:
+                    - button "Show record for Jagat Prakash Nadda and Harish Nadda" [ref=e536] [cursor=pointer]: Jagat Prakash Nadda
+                    - generic [ref=e537]: Health and Family Welfare; Chemicals and Fertilizers
+                  - cell "Harish Nadda Adult son" [ref=e538]:
+                    - button "Harish Nadda" [ref=e539] [cursor=pointer]
+                    - generic [ref=e540]: Adult son
+                  - cell "University of London, United Kingdom (law; master’s reported in 2019)" [ref=e541]
+                  - cell "United Kingdom" [ref=e543]
+                  - cell "Not verified" [ref=e544]
+                  - cell "Not verified" [ref=e545]
+                  - cell [ref=e546]:
+                    - link "Education" [ref=e547] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                    - link "Relationship" [ref=e548] [cursor=pointer]:
+                      - /url: https://indianexpress.com/article/political-pulse/rebel-cloud-over-j-p-naddas-turf-in-himachal-here-comes-the-son-8251448/lite/
+                - row [ref=e549]:
+                  - cell "Show record for Shivraj Singh Chouhan and Kartikeya Chouhan Agriculture and Farmers Welfare; Rural Development" [ref=e550]:
+                    - button "Show record for Shivraj Singh Chouhan and Kartikeya Chouhan" [ref=e551] [cursor=pointer]: Shivraj Singh Chouhan
+                    - generic [ref=e552]: Agriculture and Farmers Welfare; Rural Development
+                  - cell "Kartikeya Chouhan Adult son" [ref=e553]:
+                    - button "Kartikeya Chouhan" [ref=e554] [cursor=pointer]
+                    - generic [ref=e555]: Adult son
+                  - cell "University of Pennsylvania Law School, United States (postgraduate law degree, 2023)" [ref=e556]
+                  - cell "United States" [ref=e558]
+                  - cell "Not verified" [ref=e559]
+                  - cell "Not verified" [ref=e560]
+                  - cell [ref=e561]:
+                    - link "Education" [ref=e562] [cursor=pointer]:
+                      - /url: https://www.theweek.in/news/india/2023/05/23/madhya-pradesh-cm-chouhans-son-kartikeya-gets-into-war-of-words-with-congress.html
+                - row [ref=e563]:
+                  - cell "Show record for Shivraj Singh Chouhan and Kunal Chouhan Agriculture and Farmers Welfare; Rural Development" [ref=e564]:
+                    - button "Show record for Shivraj Singh Chouhan and Kunal Chouhan" [ref=e565] [cursor=pointer]: Shivraj Singh Chouhan
+                    - generic [ref=e566]: Agriculture and Farmers Welfare; Rural Development
+                  - cell "Kunal Chouhan Adult son" [ref=e567]:
+                    - button "Kunal Chouhan" [ref=e568] [cursor=pointer]
+                    - generic [ref=e569]: Adult son
+                  - cell "New York University, United States (undergraduate degree, 2016)" [ref=e570]
+                  - cell "United States" [ref=e572]
+                  - cell "Not verified" [ref=e573]
+                  - cell "Not verified" [ref=e574]
+                  - cell [ref=e575]:
+                    - link "Education" [ref=e576] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                    - link "Relationship" [ref=e577] [cursor=pointer]:
+                      - /url: https://timesofindia.indiatimes.com/city/bhopal/former-mp-cm-shivraj-singh-chouhans-son-kunal-gets-engaged-in-bhopal/articleshow/110390386.cms
+                - row [ref=e578]:
+                  - cell "Show record for Nirmala Sitharaman and Vangmayi Parakala Finance; Corporate Affairs" [ref=e579]:
+                    - button "Show record for Nirmala Sitharaman and Vangmayi Parakala" [ref=e580] [cursor=pointer]: Nirmala Sitharaman
+                    - generic [ref=e581]: Finance; Corporate Affairs
+                  - cell "Vangmayi Parakala Adult daughter" [ref=e582]:
+                    - button "Vangmayi Parakala" [ref=e583] [cursor=pointer]
+                    - generic [ref=e584]: Adult daughter
+                  - cell "Northwestern University Medill School, United States (master’s in journalism)" [ref=e585]
+                  - cell "United States" [ref=e587]
+                  - cell "Not verified" [ref=e588]
+                  - cell "Not verified" [ref=e589]
+                  - cell [ref=e590]:
+                    - link "Education" [ref=e591] [cursor=pointer]:
+                      - /url: https://theprint.in/india/modi-govt-ministers-prefer-oxford-harvard-for-their-childrens-education-and-not-iit-iim/369180/
+                    - link "Relationship" [ref=e592] [cursor=pointer]:
+                      - /url: https://www.financialexpress.com/life/lifestyle-who-is-vangmayi-parakala-the-low-profile-daughter-of-nirmala-sitharaman-know-about-her-education-career-and-more-3511232/lite/
+                - row [ref=e593]:
+                  - cell "Show record for Manohar Lal Housing and Urban Affairs; Power" [ref=e594]:
+                    - button "Show record for Manohar Lal" [ref=e595] [cursor=pointer]: Manohar Lal
+                    - generic [ref=e596]: Housing and Urban Affairs; Power
+                  - cell "No children reported No children reported in a July 2026 review" [ref=e597]:
+                    - generic [ref=e598]: No children reported
+                    - generic [ref=e599]: No children reported in a July 2026 review
+                  - cell "Not verified" [ref=e600]
+                  - cell "Not verified" [ref=e601]
+                  - cell "Not verified" [ref=e602]
+                  - cell "Not verified" [ref=e603]
+                  - cell [ref=e604]:
+                    - link "Family context" [ref=e605] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                - row [ref=e606]:
+                  - cell "Show record for H. D. Kumaraswamy and Nikhil Kumaraswamy Heavy Industries; Steel" [ref=e607]:
+                    - button "Show record for H. D. Kumaraswamy and Nikhil Kumaraswamy" [ref=e608] [cursor=pointer]: H. D. Kumaraswamy
+                    - generic [ref=e609]: Heavy Industries; Steel
+                  - cell "Nikhil Kumaraswamy Adult son" [ref=e610]:
+                    - button "Nikhil Kumaraswamy" [ref=e611] [cursor=pointer]
+                    - generic [ref=e612]: Adult son
+                  - cell "Periyar University, India (bachelor’s in business administration)" [ref=e613]
+                  - cell "India" [ref=e615]
+                  - cell "Not verified" [ref=e616]
+                  - cell "Not verified" [ref=e617]
+                  - cell [ref=e618]:
+                    - link "Education" [ref=e619] [cursor=pointer]:
+                      - /url: https://www.theweek.in/theweek/cover/2019/04/26/nikhil-kumaraswamy-reel-to-real.html
+                - row [ref=e620]:
+                  - cell "Show record for Jitan Ram Manjhi and Santosh Kumar Suman Micro, Small and Medium Enterprises" [ref=e621]:
+                    - button "Show record for Jitan Ram Manjhi and Santosh Kumar Suman" [ref=e622] [cursor=pointer]: Jitan Ram Manjhi
+                    - generic [ref=e623]: Micro, Small and Medium Enterprises
+                  - cell "Santosh Kumar Suman Adult son" [ref=e624]:
+                    - button "Santosh Kumar Suman" [ref=e625] [cursor=pointer]
+                    - generic [ref=e626]: Adult son
+                  - cell "University of Delhi (undergraduate and postgraduate degrees); Magadh University, Bodh Gaya (PhD, 2003)" [ref=e627]
+                  - cell "India" [ref=e629]
+                  - cell "Not verified" [ref=e630]
+                  - cell "Not verified" [ref=e631]
+                  - cell [ref=e632]:
+                    - link "Education" [ref=e633] [cursor=pointer]:
+                      - /url: https://myneta.info/biharmlc/candidate.php?candidate_id=291
+                    - link "Relationship" [ref=e634] [cursor=pointer]:
+                      - /url: https://indianexpress.com/article/india/india-others/their-man-the-cm/lite/
+                - row [ref=e635]:
+                  - cell "Show record for Rajiv Ranjan Singh (Lalan Singh) Panchayati Raj; Fisheries, Animal Husbandry and Dairying" [ref=e636]:
+                    - button "Show record for Rajiv Ranjan Singh (Lalan Singh)" [ref=e637] [cursor=pointer]: Rajiv Ranjan Singh (Lalan Singh)
+                    - generic [ref=e638]: Panchayati Raj; Fisheries, Animal Husbandry and Dairying
+                  - cell "Research gap Parliamentary biography lists one daughter; education not verified here" [ref=e639]:
+                    - generic [ref=e640]: Research gap
+                    - generic [ref=e641]: Parliamentary biography lists one daughter; education not verified here
+                  - cell "Not verified" [ref=e642]
+                  - cell "Not verified" [ref=e643]
+                  - cell "Not verified" [ref=e644]
+                  - cell "Not verified" [ref=e645]
+                  - cell [ref=e646]:
+                    - link "Family context" [ref=e647] [cursor=pointer]:
+                      - /url: https://d3u7ubx0okog7j.cloudfront.net/documents/LS_MPs_Bio_Profile_SDaZbHd.pdf#page=907
+                - row [ref=e648]:
+                  - cell "Show record for Sarbananda Sonowal Ports, Shipping and Waterways" [ref=e649]:
+                    - button "Show record for Sarbananda Sonowal" [ref=e650] [cursor=pointer]: Sarbananda Sonowal
+                    - generic [ref=e651]: Ports, Shipping and Waterways
+                  - cell "No children reported No children reported in a July 2026 review" [ref=e652]:
+                    - generic [ref=e653]: No children reported
+                    - generic [ref=e654]: No children reported in a July 2026 review
+                  - cell "Not verified" [ref=e655]
+                  - cell "Not verified" [ref=e656]
+                  - cell "Not verified" [ref=e657]
+                  - cell "Not verified" [ref=e658]
+                  - cell [ref=e659]:
+                    - link "Family context" [ref=e660] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                - row [ref=e661]:
+                  - cell "Show record for Virendra Kumar Social Justice and Empowerment" [ref=e662]:
+                    - button "Show record for Virendra Kumar" [ref=e663] [cursor=pointer]: Virendra Kumar
+                    - generic [ref=e664]: Social Justice and Empowerment
+                  - cell "Research gap Government biography lists three daughters and one son; education not verified here" [ref=e665]:
+                    - generic [ref=e666]: Research gap
+                    - generic [ref=e667]: Government biography lists three daughters and one son; education not verified here
+                  - cell "Not verified" [ref=e668]
+                  - cell "Not verified" [ref=e669]
+                  - cell "Not verified" [ref=e670]
+                  - cell "Not verified" [ref=e671]
+                  - cell [ref=e672]:
+                    - link "Family context" [ref=e673] [cursor=pointer]:
+                      - /url: https://depwd.gov.in/en/dr-virendra-kumar/
+                - row [ref=e674]:
+                  - cell "Show record for Kinjarapu Rammohan Naidu Civil Aviation" [ref=e675]:
+                    - button "Show record for Kinjarapu Rammohan Naidu" [ref=e676] [cursor=pointer]: Kinjarapu Rammohan Naidu
+                    - generic [ref=e677]: Civil Aviation
+                  - cell "Young children July 2026 review reports only young children; no adult profile" [ref=e678]:
+                    - generic [ref=e679]: Young children
+                    - generic [ref=e680]: July 2026 review reports only young children; no adult profile
+                  - cell "Not verified" [ref=e681]
+                  - cell "Not verified" [ref=e682]
+                  - cell "Not verified" [ref=e683]
+                  - cell "Not verified" [ref=e684]
+                  - cell [ref=e685]:
+                    - link "Family context" [ref=e686] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                - row [ref=e687]:
+                  - cell "Show record for Pralhad Joshi Consumer Affairs, Food and Public Distribution; New and Renewable Energy; Education" [ref=e688]:
+                    - button "Show record for Pralhad Joshi" [ref=e689] [cursor=pointer]: Pralhad Joshi
+                    - generic [ref=e690]: Consumer Affairs, Food and Public Distribution; New and Renewable Energy; Education
+                  - cell "Research gap Parliamentary biography lists three daughters; adult education not verified here" [ref=e691]:
+                    - generic [ref=e692]: Research gap
+                    - generic [ref=e693]: Parliamentary biography lists three daughters; adult education not verified here
+                  - cell "Not verified" [ref=e694]
+                  - cell "Not verified" [ref=e695]
+                  - cell "Not verified" [ref=e696]
+                  - cell "Not verified" [ref=e697]
+                  - cell [ref=e698]:
+                    - link "Family context" [ref=e699] [cursor=pointer]:
+                      - /url: https://sansad.in/ls/members/biographyM/3982?from=members
+                - row [ref=e700]:
+                  - cell "Show record for Jual Oram Tribal Affairs" [ref=e701]:
+                    - button "Show record for Jual Oram" [ref=e702] [cursor=pointer]: Jual Oram
+                    - generic [ref=e703]: Tribal Affairs
+                  - cell "Research gap Parliamentary profile lists two daughters; education not verified here" [ref=e704]:
+                    - generic [ref=e705]: Research gap
+                    - generic [ref=e706]: Parliamentary profile lists two daughters; education not verified here
+                  - cell "Not verified" [ref=e707]
+                  - cell "Not verified" [ref=e708]
+                  - cell "Not verified" [ref=e709]
+                  - cell "Not verified" [ref=e710]
+                  - cell [ref=e711]:
+                    - link "Family context" [ref=e712] [cursor=pointer]:
+                      - /url: https://sansad.in/ls/members/biographyM/279
+                - row [ref=e713]:
+                  - cell "Show record for Giriraj Singh Textiles" [ref=e714]:
+                    - button "Show record for Giriraj Singh" [ref=e715] [cursor=pointer]: Giriraj Singh
+                    - generic [ref=e716]: Textiles
+                  - cell "Research gap Parliamentary profile lists one daughter; education not verified here" [ref=e717]:
+                    - generic [ref=e718]: Research gap
+                    - generic [ref=e719]: Parliamentary profile lists one daughter; education not verified here
+                  - cell "Not verified" [ref=e720]
+                  - cell "Not verified" [ref=e721]
+                  - cell "Not verified" [ref=e722]
+                  - cell "Not verified" [ref=e723]
+                  - cell [ref=e724]:
+                    - link "Family context" [ref=e725] [cursor=pointer]:
+                      - /url: https://sansad.in/ls/members/biography/4641?from=members
+                - row [ref=e726]:
+                  - cell "Show record for Ashwini Vaishnaw and Tanya Vaishnav Railways; Information and Broadcasting; Electronics and IT" [ref=e727]:
+                    - button "Show record for Ashwini Vaishnaw and Tanya Vaishnav" [ref=e728] [cursor=pointer]: Ashwini Vaishnaw
+                    - generic [ref=e729]: Railways; Information and Broadcasting; Electronics and IT
+                  - cell "Tanya Vaishnav Adult daughter" [ref=e730]:
+                    - button "Tanya Vaishnav" [ref=e731] [cursor=pointer]
+                    - generic [ref=e732]: Adult daughter
+                  - cell "Studied in the United Kingdom; institution not named in the cited report" [ref=e733]
+                  - cell "United Kingdom" [ref=e735]
+                  - cell "Not verified" [ref=e736]
+                  - cell "Not verified" [ref=e737]
+                  - cell [ref=e738]:
+                    - link "Education" [ref=e739] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                    - link "Relationship" [ref=e740] [cursor=pointer]:
+                      - /url: https://www.pmindia.gov.in/wp-content/uploads/2021/09/Shri-Ashwini-Vaishnaw_1.pdf
+                - row [ref=e741]:
+                  - cell "Show record for Ashwini Vaishnaw and Rahul Vaishnav Railways; Information and Broadcasting; Electronics and IT" [ref=e742]:
+                    - button "Show record for Ashwini Vaishnaw and Rahul Vaishnav" [ref=e743] [cursor=pointer]: Ashwini Vaishnaw
+                    - generic [ref=e744]: Railways; Information and Broadcasting; Electronics and IT
+                  - cell "Rahul Vaishnav Adult son" [ref=e745]:
+                    - button "Rahul Vaishnav" [ref=e746] [cursor=pointer]
+                    - generic [ref=e747]: Adult son
+                  - cell "Studied in the United Kingdom; institution not named in the cited report" [ref=e748]
+                  - cell "United Kingdom" [ref=e750]
+                  - cell "Not verified" [ref=e751]
+                  - cell "Not verified" [ref=e752]
+                  - cell [ref=e753]:
+                    - link "Education" [ref=e754] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                    - link "Relationship" [ref=e755] [cursor=pointer]:
+                      - /url: https://www.pmindia.gov.in/wp-content/uploads/2021/09/Shri-Ashwini-Vaishnaw_1.pdf
+                - row [ref=e756]:
+                  - cell "Show record for Bhupender Yadav Environment, Forest and Climate Change" [ref=e757]:
+                    - button "Show record for Bhupender Yadav" [ref=e758] [cursor=pointer]: Bhupender Yadav
+                    - generic [ref=e759]: Environment, Forest and Climate Change
+                  - cell "Research gap July 2026 review reports that an unnamed daughter obtained a degree from Parsons in 2021; a name and other details are not verified here" [ref=e760]:
+                    - generic [ref=e761]: Research gap
+                    - generic [ref=e762]: July 2026 review reports that an unnamed daughter obtained a degree from Parsons in 2021; a name and other details are not verified here
+                  - 'cell "Unnamed adult daughter: degree from Parsons reported in 2021" [ref=e763]'
+                  - cell "United States" [ref=e765]
+                  - cell "Not verified" [ref=e766]
+                  - cell "Not verified" [ref=e767]
+                  - cell [ref=e768]:
+                    - link "Family context" [ref=e769] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                - row [ref=e770]:
+                  - cell "Show record for Gajendra Singh Shekhawat and Suhasini Shekhawat Culture; Tourism" [ref=e771]:
+                    - button "Show record for Gajendra Singh Shekhawat and Suhasini Shekhawat" [ref=e772] [cursor=pointer]: Gajendra Singh Shekhawat
+                    - generic [ref=e773]: Culture; Tourism
+                  - cell "Suhasini Shekhawat Adult daughter" [ref=e774]:
+                    - button "Suhasini Shekhawat" [ref=e775] [cursor=pointer]
+                    - generic [ref=e776]: Adult daughter
+                  - cell "University of Oxford, United Kingdom (diploma in advanced leadership)" [ref=e777]
+                  - cell "United Kingdom" [ref=e779]
+                  - cell "Not verified" [ref=e780]
+                  - cell "Not verified" [ref=e781]
+                  - cell [ref=e782]:
+                    - link "Education" [ref=e783] [cursor=pointer]:
+                      - /url: https://www.easternmirrornagaland.com/gajendra-singh-shekhawats-daughter-creates-record
+                - row [ref=e784]:
+                  - cell "Show record for Annpurna Devi Women and Child Development" [ref=e785]:
+                    - button "Show record for Annpurna Devi" [ref=e786] [cursor=pointer]: Annpurna Devi
+                    - generic [ref=e787]: Women and Child Development
+                  - cell "Research gap Parliamentary biography lists two sons and one daughter; education not verified here" [ref=e788]:
+                    - generic [ref=e789]: Research gap
+                    - generic [ref=e790]: Parliamentary biography lists two sons and one daughter; education not verified here
+                  - cell "Not verified" [ref=e791]
+                  - cell "Not verified" [ref=e792]
+                  - cell "Not verified" [ref=e793]
+                  - cell "Not verified" [ref=e794]
+                  - cell [ref=e795]:
+                    - link "Family context" [ref=e796] [cursor=pointer]:
+                      - /url: https://d3u7ubx0okog7j.cloudfront.net/documents/LS_MPs_Bio_Profile_SDaZbHd.pdf#page=519
+                - row [ref=e797]:
+                  - cell "Show record for Kiren Rijiju Parliamentary Affairs; Minority Affairs" [ref=e798]:
+                    - button "Show record for Kiren Rijiju" [ref=e799] [cursor=pointer]: Kiren Rijiju
+                    - generic [ref=e800]: Parliamentary Affairs; Minority Affairs
+                  - cell "Research gap July 2026 review discusses his children’s education; no adult profile displayed because age is unverified" [ref=e801]:
+                    - generic [ref=e802]: Research gap
+                    - generic [ref=e803]: July 2026 review discusses his children’s education; no adult profile displayed because age is unverified
+                  - cell "Not verified" [ref=e804]
+                  - cell "Not verified" [ref=e805]
+                  - cell "Not verified" [ref=e806]
+                  - cell "Not verified" [ref=e807]
+                  - cell [ref=e808]:
+                    - link "Family context" [ref=e809] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                - row [ref=e810]:
+                  - cell "Show record for Hardeep Singh Puri and Himayani Puri Petroleum and Natural Gas" [ref=e811]:
+                    - button "Show record for Hardeep Singh Puri and Himayani Puri" [ref=e812] [cursor=pointer]: Hardeep Singh Puri
+                    - generic [ref=e813]: Petroleum and Natural Gas
+                  - cell "Himayani Puri Adult daughter" [ref=e814]:
+                    - button "Himayani Puri" [ref=e815] [cursor=pointer]
+                    - generic [ref=e816]: Adult daughter
+                  - cell "University of Pennsylvania, United States (Wharton BS and Engineering BAS)" [ref=e817]
+                  - cell "United States" [ref=e819]
+                  - cell "United States" [ref=e820]
+                  - cell "Not verified" [ref=e821]
+                  - cell [ref=e822]:
+                    - link "Education" [ref=e823] [cursor=pointer]:
+                      - /url: https://firstmanhattan.com/team/himayani-puri
+                    - link "Relationship" [ref=e824] [cursor=pointer]:
+                      - /url: https://www.pmindia.gov.in/wp-content/uploads/2024/07/Sh.-Hardeep-S-Puri.pdf#page=3
+                    - link "Residence" [ref=e825] [cursor=pointer]:
+                      - /url: https://firstmanhattan.com/team/himayani-puri
+                - row [ref=e826]:
+                  - cell "Show record for Hardeep Singh Puri and Tilottama Puri Petroleum and Natural Gas" [ref=e827]:
+                    - button "Show record for Hardeep Singh Puri and Tilottama Puri" [ref=e828] [cursor=pointer]: Hardeep Singh Puri
+                    - generic [ref=e829]: Petroleum and Natural Gas
+                  - cell "Tilottama Puri Adult daughter" [ref=e830]:
+                    - button "Tilottama Puri" [ref=e831] [cursor=pointer]
+                    - generic [ref=e832]: Adult daughter
+                  - cell "University of Warwick (LLB); University College London (LLM), United Kingdom" [ref=e833]
+                  - cell "United Kingdom" [ref=e835]
+                  - cell "Not verified" [ref=e836]
+                  - cell "Not verified" [ref=e837]
+                  - cell [ref=e838]:
+                    - link "Education" [ref=e839] [cursor=pointer]:
+                      - /url: https://static1.squarespace.com/static/547e1c72e4b02f3861ce8af3/t/5a8b95959140b7effc568f76/1519097238351/NGOCSD-NY%2B2-28-18%2BPhotos%2B%26%2BBios%2B-%2BA2a.pdf
+                    - link "Relationship" [ref=e840] [cursor=pointer]:
+                      - /url: https://timesofindia.indiatimes.com/education/web-stories/10-politicians-whose-children-pursued-higher-education-abroad/photostory/114432729.cms
+                - row [ref=e841]:
+                  - cell "Show record for Mansukh Mandaviya and Disha Mandaviya Labour and Employment; Youth Affairs and Sports" [ref=e842]:
+                    - button "Show record for Mansukh Mandaviya and Disha Mandaviya" [ref=e843] [cursor=pointer]: Mansukh Mandaviya
+                    - generic [ref=e844]: Labour and Employment; Youth Affairs and Sports
+                  - cell "Disha Mandaviya Adult daughter" [ref=e845]:
+                    - button "Disha Mandaviya" [ref=e846] [cursor=pointer]
+                    - generic [ref=e847]: Adult daughter
+                  - cell "Vadodara Medical College, India (MBBS student in 2021)" [ref=e848]
+                  - cell "India" [ref=e850]
+                  - cell "Not verified" [ref=e851]
+                  - cell "Not verified" [ref=e852]
+                  - cell [ref=e853]:
+                    - link "Education" [ref=e854] [cursor=pointer]:
+                      - /url: https://timesofindia.indiatimes.com/city/ahmedabad/mandaviyas-daughter-serves-at-covid-hospital/articleshow/82264407.cms
+                - row [ref=e855]:
+                  - cell "Show record for Chirag Paswan Food Processing Industries" [ref=e856]:
+                    - button "Show record for Chirag Paswan" [ref=e857] [cursor=pointer]: Chirag Paswan
+                    - generic [ref=e858]: Food Processing Industries
+                  - cell "No children reported No children reported in a July 2026 review" [ref=e859]:
+                    - generic [ref=e860]: No children reported
+                    - generic [ref=e861]: No children reported in a July 2026 review
+                  - cell "Not verified" [ref=e862]
+                  - cell "Not verified" [ref=e863]
+                  - cell "Not verified" [ref=e864]
+                  - cell "Not verified" [ref=e865]
+                  - cell [ref=e866]:
+                    - link "Family context" [ref=e867] [cursor=pointer]:
+                      - /url: https://scroll.in/article/1094109/education-crisis-in-india-puts-spotlight-on-cabinet-ministers-children-studying-abroad
+                - row [ref=e868]:
+                  - cell "Show record for C. R. Patil Jal Shakti" [ref=e869]:
+                    - button "Show record for C. R. Patil" [ref=e870] [cursor=pointer]: C. R. Patil
+                    - generic [ref=e871]: Jal Shakti
+                  - cell "Research gap Parliamentary profile lists one son and three daughters; education not verified here" [ref=e872]:
+                    - generic [ref=e873]: Research gap
+                    - generic [ref=e874]: Parliamentary profile lists one son and three daughters; education not verified here
+                  - cell "Not verified" [ref=e875]
+                  - cell "Not verified" [ref=e876]
+                  - cell "Not verified" [ref=e877]
+                  - cell "Not verified" [ref=e878]
+                  - cell [ref=e879]:
+                    - link "Family context" [ref=e880] [cursor=pointer]:
+                      - /url: https://www.india.gov.in/directory/whos-who/ministers-details?house=loksabha&mpno=4452&p=lok-sabha-members
+          - paragraph [ref=e881]: Source-rich examples appear first. “Not verified” means no source-backed claim is published here; a degree abroad does not establish residence or citizenship.
+        - complementary "Selected record details" [ref=e882]:
+          - generic [ref=e883]:
+            - heading "S. Jaishankar" [level=2] [ref=e884]
+            - paragraph [ref=e885]: Minister of External Affairs
+          - generic [ref=e886]:
+            - heading "Adult child profile" [level=3] [ref=e887]
+            - paragraph [ref=e888]: Dhruva JaishankarAdult son
+            - generic [ref=e889]:
+              - generic [ref=e890]:
+                - term [ref=e891]: Education
+                - definition [ref=e892]: Macalester College (BA); Georgetown University (MA)
+              - generic [ref=e893]:
+                - term [ref=e894]: Study country
+                - definition [ref=e895]: United States
+              - generic [ref=e896]:
+                - term [ref=e897]: Reported residence
+                - definition [ref=e898]: Not verified
+              - generic [ref=e899]:
+                - term [ref=e900]: Foreign citizenship
+                - definition [ref=e901]: Not verified
+            - paragraph [ref=e902]: He described himself as an Indian citizen in 2025 congressional testimony. His Washington-based role does not establish where he is settled.
+          - generic [ref=e903]:
+            - heading "Sources" [level=3] [ref=e904]
+            - list [ref=e905]:
+              - listitem [ref=e906]:
+                - link "Education source" [ref=e907] [cursor=pointer]:
+                  - /url: https://docs.house.gov/meetings/FA/FA19/20251210/118737/HHRG-119-FA19-Bio-JaishankarD-20251210.pdf
+              - listitem [ref=e908]:
+                - link "Relationship source" [ref=e909] [cursor=pointer]:
+                  - /url: https://docs.house.gov/meetings/FA/FA19/20251210/118737/HHRG-119-FA19-Wstate-JaishankarD-20251210.pdf
+            - button "Suggest a source or correction" [ref=e910] [cursor=pointer]
+          - generic [ref=e911]:
+            - heading "Reading this record" [level=3] [ref=e912]
+            - paragraph [ref=e913]: A study country does not establish where a person is settled. Foreign citizenship needs its own direct evidence. “Not verified” is not a negative claim.
+          - generic [ref=e914]:
+            - heading "Discussion (moderated)" [level=3] [ref=e915]
+            - paragraph [ref=e916]: No reviewed comments yet. Add a question or correction for review.
+            - generic [ref=e917]:
+              - textbox "Your name (optional)" [ref=e918]
+              - textbox "Ask a question or suggest a correction" [ref=e919]
+              - button "Post for review" [ref=e920] [cursor=pointer]
+            - status [ref=e921]
+    - generic [ref=e923]:
+      - generic [ref=e924]:
+        - heading "How records are checked" [level=2] [ref=e925]
+        - paragraph [ref=e926]: Updated 1 December 2026. Source searches are targeted and ongoing.
+      - generic [ref=e927]:
+        - paragraph [ref=e928]:
+          - strong [ref=e929]: Public evidence.
+          - text: Each listed fact links to a government record, institution, first-person account, or reporting.
+        - paragraph [ref=e930]:
+          - strong [ref=e931]: Separate claims.
+          - text: Education, residence and citizenship have different evidence standards.
+        - paragraph [ref=e932]:
+          - strong [ref=e933]: Reviewed discussion.
+          - text: Contributions enter a moderation queue. We exclude minors, addresses, live whereabouts and rumours.
+  - contentinfo [ref=e934]:
+    - generic [ref=e935]:
+      - strong [ref=e936]: PUBLIC RECORD INDIA
+      - generic [ref=e937]: Local prototype for verifiable civic discussion
+      - button "Suggest a correction" [ref=e938] [cursor=pointer]
