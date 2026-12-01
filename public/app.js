@@ -10,7 +10,6 @@ const el = (tag, className, content) => {
   if (content !== undefined) node.textContent = content;
   return node;
 };
-const profileCount = id => data.profiles.filter(p => p.ministerId === id).length;
 
 function sourceLink(label, url) {
   const a = el('a', '', label);
@@ -53,7 +52,7 @@ function renderTable() {
     const fields = [
       minister.name, minister.portfolio, minister.familyStatus, minister.contextEducation,
       minister.contextStudyCountries.join(' '), profile?.person, profile?.education,
-      profile?.studyCountries.join(' '), profile?.residenceCountry
+      profile?.studyCountries.join(' ')
     ];
     return !query || fields.filter(Boolean).join(' ').toLowerCase().includes(query);
   });
@@ -62,7 +61,7 @@ function renderTable() {
   if (!visible.length) {
     const row = el('tr');
     const cell = el('td', 'table-empty', 'No records match these filters.');
-    cell.colSpan = 7;
+    cell.colSpan = 5;
     row.append(cell);
     body.append(row);
     return;
@@ -107,16 +106,12 @@ function renderTable() {
     } else educationCell.textContent = 'Not verified';
     const countries = profile ? profile.studyCountries : minister.contextStudyCountries;
     const studyCell = el('td', countries.length ? '' : 'unknown-cell', countries.length ? countries.join(', ') : 'Not verified');
-    const residenceCell = el('td', profile?.residenceCountry ? '' : 'unknown-cell', profile?.residenceCountry || 'Not verified');
-    const citizenshipCell = el('td', profile?.foreignCitizenship ? '' : 'unknown-cell', profile?.foreignCitizenship || 'Not verified');
     const sourceCell = el('td', 'table-sources');
     if (profile) {
       sourceCell.append(sourceLink('Education', profile.educationSource));
       if (profile.relationSource !== profile.educationSource) sourceCell.append(sourceLink('Relationship', profile.relationSource));
-      if (profile.settlementSource) sourceCell.append(sourceLink('Residence', profile.settlementSource));
-      if (profile.citizenshipSource) sourceCell.append(sourceLink('Citizenship', profile.citizenshipSource));
     } else if (minister.familyStatusSource) sourceCell.append(sourceLink('Family context', minister.familyStatusSource));
-    row.append(ministerCell, personCell, educationCell, studyCell, residenceCell, citizenshipCell, sourceCell);
+    row.append(ministerCell, personCell, educationCell, studyCell, sourceCell);
     body.append(row);
   }
 }
@@ -155,12 +150,9 @@ function renderDetail() {
   const facts = el('dl', 'fact-list');
   facts.append(
     factRow('Education', profile?.education || minister.contextEducation),
-    factRow('Study country', (profile?.studyCountries || minister.contextStudyCountries).join(', ')),
-    factRow('Reported residence', profile?.settlement),
-    factRow('Foreign citizenship', profile?.foreignCitizenship)
+    factRow('Study country', (profile?.studyCountries || minister.contextStudyCountries).join(', '))
   );
   record.append(facts);
-  if (profile?.note) record.append(el('p', 'detail-note', profile.note));
   panel.append(record);
 
   const sources = detailSection('Sources');
@@ -168,139 +160,18 @@ function renderDetail() {
   if (profile) {
     sourceList.append(sourceItem('Education source', profile.educationSource));
     if (profile.relationSource !== profile.educationSource) sourceList.append(sourceItem('Relationship source', profile.relationSource));
-    if (profile.settlementSource) sourceList.append(sourceItem('Residence source', profile.settlementSource));
-    if (profile.citizenshipSource) sourceList.append(sourceItem('Citizenship source', profile.citizenshipSource));
   } else if (minister.familyStatusSource) sourceList.append(sourceItem('Family context source', minister.familyStatusSource));
   sources.append(sourceList);
-  if (data.communityEnabled !== false) {
-    const suggest = el('button', 'detail-submit', 'Suggest a source or correction');
-    suggest.type = 'button';
-    suggest.addEventListener('click', openSubmit);
-    sources.append(suggest);
-  }
   panel.append(sources);
-
-  const method = detailSection('Reading this record');
-  method.append(el('p', 'method-note', 'A study country does not establish where a person is settled. Foreign citizenship needs its own direct evidence. “Not verified” is not a negative claim.'));
-  panel.append(method);
-
-  const publishedEvidence = data.published.filter(p => p.type === 'evidence' && p.ministerId === selected);
-  if (publishedEvidence.length) {
-    const community = detailSection('Community sources');
-    for (const post of publishedEvidence) {
-      const item = el('div', 'community-item');
-      item.append(el('strong', '', post.person + ' · ' + post.field), el('p', '', post.claim), sourceLink('Read submitted source', post.source));
-      community.append(item);
-    }
-    panel.append(community);
-  }
-
-  if (data.communityEnabled === false) return;
-  const discussion = detailSection('Discussion (moderated)');
-  const comments = data.published.filter(p => p.type === 'comment' && p.ministerId === selected);
-  if (!comments.length) discussion.append(el('p', 'discussion-empty', 'No reviewed comments yet. Add a question or correction for review.'));
-  for (const post of comments) {
-    const item = el('div', 'comment');
-    item.append(el('strong', '', post.name), el('p', '', post.comment));
-    discussion.append(item);
-  }
-  const form = el('form', 'comment-form');
-  const name = el('input');
-  name.name = 'name'; name.placeholder = 'Your name (optional)'; name.maxLength = 60;
-  const comment = el('input');
-  comment.name = 'comment'; comment.placeholder = 'Ask a question or suggest a correction'; comment.required = true; comment.minLength = 10; comment.maxLength = 600;
-  const send = el('button', '', 'Post for review'); send.type = 'submit';
-  form.append(name, comment, send);
-  const status = el('p', 'form-message');
-  status.setAttribute('role', 'status');
-  form.addEventListener('submit', async event => {
-    event.preventDefault();
-    try {
-      const result = await post('/api/comment', { ministerId: selected, name: name.value, comment: comment.value });
-      status.textContent = result.message;
-      comment.value = '';
-    } catch (error) { status.textContent = error.message; }
-  });
-  discussion.append(form, status);
-  panel.append(discussion);
 }
 
-async function post(url, body, token) {
-  const headers = { 'content-type': 'application/json' };
-  if (token) headers['x-admin-token'] = token;
-  const response = await fetch(url, { method: 'POST', headers, body: JSON.stringify(body) });
-  const result = await response.json();
-  if (!response.ok) throw new Error(result.error || 'Request failed');
-  return result;
-}
-function openSubmit() {
-  $('#submitMinister').value = selected;
-  $('#submitMessage').textContent = '';
-  $('#submitDialog').showModal();
-}
-async function loadPending() {
-  const token = $('#adminToken').value.trim();
-  const response = await fetch('/api/pending', { headers: { 'x-admin-token': token } });
-  const pending = await response.json();
-  if (!response.ok) throw new Error(pending.error || 'Could not load queue');
-  const list = $('#pendingList');
-  list.replaceChildren();
-  if (!pending.length) list.append(el('p', '', 'Queue is empty.'));
-  for (const entry of pending) {
-    const box = el('div', 'pending-item');
-    const minister = data.roster.ministers.find(m => m.id === entry.ministerId);
-    box.append(el('strong', '', (entry.type === 'evidence' ? 'Evidence' : 'Comment') + ' · ' + (minister?.name || entry.ministerId)));
-    if (entry.type === 'evidence') box.append(el('p', '', entry.person + ' · ' + entry.field + ': ' + entry.claim), sourceLink('Open source', entry.source));
-    else box.append(el('p', '', entry.name + ': ' + entry.comment));
-    const actions = el('div', 'pending-actions');
-    for (const action of ['approve', 'reject']) {
-      const button = el('button', action === 'reject' ? 'reject' : '', action === 'approve' ? 'Approve' : 'Reject');
-      button.type = 'button';
-      button.addEventListener('click', async () => {
-        try { await post('/api/moderate', { id: entry.id, action }, token); await refresh(); await loadPending(); $('#reviewMessage').textContent = 'Review saved.'; }
-        catch (error) { $('#reviewMessage').textContent = error.message; }
-      });
-      actions.append(button);
-    }
-    box.append(actions);
-    list.append(box);
-  }
-  const publishedList = $('#publishedList');
-  publishedList.replaceChildren();
-  if (!data.published.length) publishedList.append(el('p', '', 'No community posts published.'));
-  for (const item of data.published) {
-    const box = el('div', 'pending-item');
-    const minister = data.roster.ministers.find(m => m.id === item.ministerId);
-    box.append(el('strong', '', (item.type === 'evidence' ? 'Evidence' : 'Comment') + ' · ' + (minister?.name || item.ministerId)));
-    box.append(el('p', '', item.type === 'evidence' ? item.person + ': ' + item.claim : item.name + ': ' + item.comment));
-    const remove = el('button', 'reject', 'Remove');
-    remove.type = 'button';
-    remove.addEventListener('click', async () => {
-      try { await post('/api/moderate', { id: item.id, action: 'remove' }, token); await refresh(); await loadPending(); $('#reviewMessage').textContent = 'Published item removed.'; }
-      catch (error) { $('#reviewMessage').textContent = error.message; }
-    });
-    const actions = el('div', 'pending-actions');
-    actions.append(remove); box.append(actions); publishedList.append(box);
-  }
-}
 async function refresh() {
   const response = await fetch('/api/data');
   if (!response.ok) throw new Error('Could not load directory');
   data = await response.json();
-  const communityEnabled = data.communityEnabled !== false;
-  document.querySelectorAll('[data-community]').forEach(node => { node.hidden = !communityEnabled; });
-  $('#communityNotice').hidden = communityEnabled;
   $('#coverageMinisters').textContent = data.roster.ministers.length;
   $('#coverageProfiles').textContent = data.profiles.length;
-  $('#coverageResidence').textContent = data.profiles.filter(p => p.residenceCountry).length;
   $('#rosterLink').href = data.roster.source;
-  const select = $('#submitMinister');
-  select.replaceChildren();
-  for (const minister of data.roster.ministers) {
-    const option = el('option', '', minister.name);
-    option.value = minister.id;
-    select.append(option);
-  }
   renderTable();
   renderDetail();
 }
@@ -312,30 +183,10 @@ document.querySelectorAll('.filter').forEach(button => button.addEventListener('
   document.querySelectorAll('.filter').forEach(item => item.classList.toggle('active', item === button));
   renderTable();
 }));
-$('#heroContribute').addEventListener('click', openSubmit);
-$('#footerContribute').addEventListener('click', openSubmit);
-function openReview() { $('#reviewMessage').textContent = ''; $('#reviewDialog').showModal(); }
-$('#openReview').addEventListener('click', openReview);
-$('#footerReview').addEventListener('click', openReview);
-document.querySelectorAll('[data-close]').forEach(button => button.addEventListener('click', () => document.getElementById(button.dataset.close).close()));
-$('#submitForm').addEventListener('submit', async event => {
-  event.preventDefault();
-  const form = event.currentTarget;
-  try {
-    const result = await post('/api/submit', Object.fromEntries(new FormData(form)));
-    $('#submitMessage').textContent = result.message;
-    form.reset();
-    $('#submitMinister').value = selected;
-  } catch (error) { $('#submitMessage').textContent = error.message; }
-});
-$('#loadPending').addEventListener('click', async () => {
-  try { await loadPending(); $('#reviewMessage').textContent = ''; }
-  catch (error) { $('#reviewMessage').textContent = error.message; }
-});
 refresh().catch(() => {
   const row = el('tr');
   const cell = el('td', 'table-empty', 'Could not load the directory. Refresh the page.');
-  cell.colSpan = 7;
+  cell.colSpan = 5;
   row.append(cell);
   $('#recordRows').replaceChildren(row);
 });

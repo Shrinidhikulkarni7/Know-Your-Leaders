@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <title>Public Record India — Source-led cabinet directory</title>
-  <meta name="description" content="A source-led directory of publicly documented education and foreign status of adult children of India's Union Cabinet ministers.">
+  <title>Know Your Leaders — Sourced cabinet family directory</title>
+  <meta name="description" content="Sourced information on where adult children of India's Prime Minister and Union Cabinet ministers studied.">
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" defer></script>
   <script src="/analytics-init.js" defer></script>
@@ -14,13 +14,11 @@
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="#directory" aria-label="Public Record India directory">PUBLIC RECORD <span>INDIA</span></a>
+      <a class="brand" href="#directory" aria-label="Know Your Leaders directory">KNOW YOUR <span>LEADERS</span></a>
       <nav class="main-nav" aria-label="Main navigation">
         <a class="nav-active" href="#directory">Directory</a>
         <a href="#method">Method</a>
-        <button id="openReview" data-community type="button">Review queue</button>
       </nav>
-      <button id="heroContribute" data-community class="button button-accent header-action" type="button">Submit a source</button>
     </div>
   </header>
 
@@ -28,9 +26,8 @@
     <section id="directory" class="directory-shell">
       <div class="intro">
         <div>
-          <h1>The public record,<br class="mobile-break"> clearly sourced.</h1>
-          <p>A source-led directory of adult children of India’s Prime Minister and Union Cabinet ministers.</p>
-          <p id="communityNotice" hidden>Source submissions and discussion are temporarily unavailable while hosted moderation is being set up.</p>
+          <h1>Where they studied,<br class="mobile-break"> with sources.</h1>
+          <p>Education and study countries reported for adult children of India’s Prime Minister and Union Cabinet ministers.</p>
         </div>
         <a id="rosterLink" class="roster-link" target="_blank" rel="noopener noreferrer">Official Cabinet roster <span aria-hidden="true">↗</span></a>
       </div>
@@ -38,8 +35,6 @@
       <div class="coverage" aria-label="Directory coverage">
         <span><strong id="coverageMinisters">30</strong> ministers</span>
         <span><strong id="coverageProfiles">23</strong> sourced adult profiles</span>
-        <span><strong id="coverageResidence">2</strong> reported foreign residences</span>
-        <span class="coverage-note">No foreign citizenship claim verified</span>
       </div>
 
       <div class="workspace">
@@ -69,20 +64,18 @@
           <p class="mobile-table-hint">Scroll sideways to see country and sources.</p>
           <div class="table-scroll" role="region" aria-label="Scrollable directory table" tabindex="0">
             <table class="record-table">
-              <caption class="sr-only">Source-backed education, residence and citizenship records for children of Union Cabinet ministers</caption>
+              <caption class="sr-only">Sourced education and study country information for adult children of Union Cabinet ministers</caption>
               <thead><tr>
                 <th scope="col">Minister</th>
                 <th scope="col">Adult child / context</th>
                 <th scope="col">Education</th>
                 <th scope="col">Study country</th>
-                <th scope="col">Reported residence</th>
-                <th scope="col">Foreign citizenship</th>
                 <th scope="col">Sources</th>
               </tr></thead>
               <tbody id="recordRows"></tbody>
             </table>
           </div>
-          <p class="table-note">Source-rich examples appear first. “Not verified” means no source-backed claim is published here; a degree abroad does not establish residence or citizenship.</p>
+          <p class="table-note">“Not verified” means a source-backed detail is not available in this directory.</p>
         </section>
 
         <aside id="detail" class="detail-panel" aria-label="Selected record details"></aside>
@@ -91,40 +84,16 @@
 
     <section id="method" class="method">
       <div class="method-inner">
-        <div><h2>How records are checked</h2><p>Updated 1 December 2026. Source searches are targeted and ongoing.</p></div>
+        <div><h2>About this directory</h2><p>Cabinet roster dated 25 July 2026.</p></div>
         <div class="method-points">
-          <p><strong>Public evidence.</strong> Each listed fact links to a government record, institution, first-person account, or reporting.</p>
-          <p><strong>Separate claims.</strong> Education, residence and citizenship have different evidence standards.</p>
-          <p><strong>Reviewed discussion.</strong> Contributions enter a moderation queue when enabled. We exclude minors, addresses, live whereabouts and rumours.</p>
+          <p><strong>Direct sources.</strong> Education details link to public records, institutions, or reporting.</p>
+          <p><strong>Adults only.</strong> The directory excludes information about minors and private addresses.</p>
+          <p><strong>Open gaps.</strong> An empty record means we have not verified a detail; it makes no claim about a family.</p>
         </div>
       </div>
     </section>
   </main>
 
-  <footer><div class="footer-inner"><strong>PUBLIC RECORD INDIA</strong><span>Source-led civic directory</span><button id="footerReview" data-community type="button">Review queue</button><button id="footerContribute" data-community type="button">Suggest a correction</button></div></footer>
-
-  <dialog id="submitDialog" aria-labelledby="submitTitle"><form id="submitForm" class="dialog-card">
-    <button class="close" type="button" data-close="submitDialog" aria-label="Close">×</button>
-    <h2 id="submitTitle">Submit a public source</h2>
-    <p>Submit a publicly reported fact about an adult. A moderator checks it before it appears.</p>
-    <label>Minister<select name="ministerId" id="submitMinister" required></select></label>
-    <label>Adult person's name<input name="person" maxlength="100" required></label>
-    <label>What does the source address?<select name="field" required><option value="education">Education</option><option value="settlement">Foreign settlement</option><option value="citizenship">Citizenship</option><option value="correction">Correction</option></select></label>
-    <label>Precise claim<textarea name="claim" minlength="10" maxlength="600" rows="3" required placeholder="State only what the source directly supports"></textarea></label>
-    <label>Public source URL<input name="source" type="url" maxlength="1000" required placeholder="https://..."></label>
-    <p class="form-note">Do not submit information about minors or private addresses.</p>
-    <button class="button button-accent full" type="submit">Send for review</button>
-    <p class="form-message" id="submitMessage" role="status"></p>
-  </form></dialog>
-
-  <dialog id="reviewDialog" aria-labelledby="reviewTitle"><div class="dialog-card review-card">
-    <button class="close" type="button" data-close="reviewDialog" aria-label="Close">×</button>
-    <h2 id="reviewTitle">Review queue</h2>
-    <p>Enter the token stored in <code>.local-admin-token</code> on this computer.</p>
-    <label>Moderator token<input id="adminToken" type="password" autocomplete="off"></label>
-    <button id="loadPending" class="button button-accent" type="button">Load queue</button>
-    <p class="form-message" id="reviewMessage" role="status"></p>
-    <div id="pendingList"></div><h3>Published community posts</h3><div id="publishedList"></div>
-  </div></dialog>
+  <footer><div class="footer-inner"><strong>KNOW YOUR LEADERS</strong><span>Public information, directly sourced.</span></div></footer>
 </body>
 </html>
