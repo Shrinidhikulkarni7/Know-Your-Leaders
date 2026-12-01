@@ -20,12 +20,10 @@ function sourceLink(label, url) {
 function renderCountrySummary() {
   const counts = new Map();
   let unverified = 0;
-  let multiple = 0;
   for (const profile of data.profiles) {
-    const countries = [...new Set(profile.studyCountries || [])];
-    if (!countries.length) unverified++;
-    if (countries.length > 1) multiple++;
-    for (const country of countries) counts.set(country, (counts.get(country) || 0) + 1);
+    const country = profile.finalStudyCountry;
+    if (!country) unverified++;
+    else counts.set(country, (counts.get(country) || 0) + 1);
   }
   const entries = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   const max = entries[0]?.[1] || 1;
@@ -43,10 +41,8 @@ function renderCountrySummary() {
     item.append(label, track);
     list.append(item);
   }
-  const notes = [];
-  if (multiple) notes.push(`${multiple} ${multiple === 1 ? 'profile lists' : 'profiles list'} more than one country`);
-  if (unverified) notes.push(`${unverified} ${unverified === 1 ? 'profile has' : 'profiles have'} no verified study country`);
-  $('#countrySummaryNote').textContent = notes.length ? `${notes.join('; ')}. Each profile is counted once per country.` : 'Each profile is counted once per country.';
+  const gap = unverified ? ` ${unverified} ${unverified === 1 ? 'profile has' : 'profiles have'} no verified study country.` : '';
+  $('#countrySummaryNote').textContent = `One count per person, based on the last documented study. This does not establish where they live.${gap}`;
 }
 function allRows() {
   const profilesById = new Map();
@@ -71,10 +67,10 @@ function filteredRows() {
     if (state !== 'all' && leader.state !== state) return false;
     if (party !== 'all' && leader.party !== party) return false;
     if (filter === 'documented' && !profile) return false;
-    const countries = profile?.studyCountries || leader.contextStudyCountries || [];
-    if (country !== 'all' && (country === 'unknown' ? countries.length : !countries.includes(country))) return false;
+    const lastCountry = profile ? profile.finalStudyCountry : leader.contextStudyCountries?.at(-1) || null;
+    if (country !== 'all' && (country === 'unknown' ? lastCountry : lastCountry !== country)) return false;
     const terms = [leader.name, leader.role, leader.portfolio, leader.party, leader.state, leader.period,
-      leader.familyStatus, leader.contextEducation, profile?.person, profile?.education, countries.join(' ')];
+      leader.familyStatus, leader.contextEducation, profile?.person, profile?.education, lastCountry];
     return !query || terms.filter(Boolean).join(' ').toLowerCase().includes(query);
   });
   if (filter === 'documented') rows.sort((a, b) => a.leader.name.localeCompare(b.leader.name) || a.profile.person.localeCompare(b.profile.person));
@@ -141,13 +137,14 @@ function renderTable() {
       educationCell.title = education;
       educationCell.append(el('span', '', education));
     } else educationCell.textContent = 'Not verified';
-    const countries = profile?.studyCountries || leader.contextStudyCountries || [];
-    const studyCell = el('td', countries.length ? '' : 'unknown-cell', countries.length ? countries.join(', ') : 'Not verified');
+    const lastCountry = profile ? profile.finalStudyCountry : leader.contextStudyCountries?.at(-1) || null;
+    const studyCell = el('td', lastCountry ? '' : 'unknown-cell', lastCountry || 'Not verified');
     const sources = el('td', 'table-sources');
     sources.append(sourceLink(leader.sourceLabel || 'Office', leader.source));
     if (profile) {
       sources.append(sourceLink('Education', profile.educationSource));
       if (profile.relationSource !== profile.educationSource) sources.append(sourceLink('Relationship', profile.relationSource));
+      if (profile.finalStudyCountrySource) sources.append(sourceLink('Study order', profile.finalStudyCountrySource));
     } else if (leader.familyStatusSource) sources.append(sourceLink('Family context', leader.familyStatusSource));
     row.append(personCell, leaderCell, educationCell, studyCell, sources);
     fragment.append(row);
@@ -189,7 +186,7 @@ function renderDetail() {
   if (!profile) record.append(el('p', 'detail-context', leader.familyStatus || 'No sourced adult-child education profile is available for this leader.'));
   const facts = el('dl', 'fact-list');
   facts.append(factRow('Education', profile?.education || leader.contextEducation),
-    factRow('Study country', (profile?.studyCountries || leader.contextStudyCountries || []).join(', ')));
+    factRow('Last study country', profile ? profile.finalStudyCountry : leader.contextStudyCountries?.at(-1)));
   record.append(facts);
   panel.append(record);
   const sources = detailSection('Sources');
@@ -198,6 +195,7 @@ function renderDetail() {
   if (profile) {
     list.append(sourceItem('Education source', profile.educationSource));
     if (profile.relationSource !== profile.educationSource) list.append(sourceItem('Relationship source', profile.relationSource));
+    if (profile.finalStudyCountrySource) list.append(sourceItem('Study order source', profile.finalStudyCountrySource));
   } else if (leader.familyStatusSource) list.append(sourceItem('Family context source', leader.familyStatusSource));
   sources.append(list);
   panel.append(sources);
@@ -221,7 +219,7 @@ async function refresh() {
     option.value = party;
     return option;
   }));
-  const countries = [...new Set(data.profiles.flatMap(item => item.studyCountries || []))].sort();
+  const countries = [...new Set(data.profiles.map(item => item.finalStudyCountry).filter(Boolean))].sort();
   $('#countryFilter').append(...countries.map(country => {
     const option = el('option', '', country);
     option.value = country;

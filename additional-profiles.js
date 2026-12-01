@@ -155,11 +155,13 @@ export const additionalProfiles = [
   },
   {
     ministerId: 'cm-history-155', person: 'Deepender Singh Hooda', relation: 'Adult son',
-    education: 'Birla Institute, Maharshi Dayanand University (BTech); Kelley School of Business, Indiana University (MBA); Campus Law Centre (law)',
+    education: 'Birla Institute, Maharshi Dayanand University (BTech); Kelley School of Business, Indiana University (MBA, 2003); Campus Law Centre, University of Delhi (LLB, 2020)',
     educationSource: 'https://sansad.in/ls/members/biography/4207',
     relationSource: 'https://sansad.in/ls/members/biography/4207',
     studyCountries: ['India', 'United States'],
-    note: 'His parliamentary biography names Bhupinder Singh Hooda as his father and lists the qualifications.'
+    finalStudyCountry: 'India',
+    finalStudyCountrySource: 'https://economictimes.indiatimes.com/news/elections/lok-sabha/india/ls-polls-congress-rohtak-candidate-deepender-hooda-declares-assets-worth-rs-69-cr/articleshow/109842819.cms',
+    note: 'His parliamentary biography names Bhupinder Singh Hooda as his father and lists the qualifications. Reporting dates the Delhi law degree to 2020, after his 2003 US MBA.'
   },
   {
     ministerId: 'union-q3504490', person: 'Praniti Shinde', relation: 'Adult daughter',

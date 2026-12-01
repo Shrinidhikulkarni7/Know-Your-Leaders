@@ -50,8 +50,12 @@ test('roster, evidence queue, and moderation', async () => {
     assert.match(profile.relationSource, /^https:\/\//);
     assert.ok(Array.isArray(profile.studyCountries), `${profile.person} needs an explicit study-country value`);
     for (const country of profile.studyCountries) assert.ok(['India', 'United Kingdom', 'United States', 'Canada', 'Australia', 'Switzerland'].includes(country));
+    assert.ok(profile.finalStudyCountry === null || profile.studyCountries.includes(profile.finalStudyCountry));
+    if (profile.finalStudyCountrySource) assert.match(profile.finalStudyCountrySource, /^https:\/\//);
     assert.equal(profile.note, undefined);
   }
+  assert.equal(initial.body.profiles.filter(profile => profile.finalStudyCountry).length, 59);
+  assert.equal(initial.body.profiles.find(profile => profile.person === 'Deepender Singh Hooda').finalStudyCountry, 'India');
   const bad = await request('POST', '/api/submit', { ministerId: 's-jaishankar', person: 'Someone', field: 'citizenship', claim: 'Unsupported claim', source: 'javascript:alert(1)' });
   assert.equal(bad.status, 400);
   const submitted = await request('POST', '/api/submit', { ministerId: 's-jaishankar', person: 'Adult Person', field: 'correction', claim: 'This is a test correction.', source: 'https://example.org/public-record' });

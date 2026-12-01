@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>Know Your Leaders — Where politicians’ adult children studied</title>
-  <meta name="description" content="Sourced education and study countries for adult children of Indian political leaders, with direct links to public records and reporting.">
+  <meta name="description" content="Sourced education and last documented study countries for adult children of Indian political leaders, with links to public records and reporting.">
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" defer></script>
   <script src="/analytics-init.js" defer></script>
@@ -39,8 +39,8 @@
 
       <section class="country-summary" aria-labelledby="countrySummaryTitle">
         <div class="country-summary-heading">
-          <h2 id="countrySummaryTitle">Study countries</h2>
-          <p>Sourced adult profiles by country</p>
+          <h2 id="countrySummaryTitle">Last study country</h2>
+          <p>One country per sourced profile</p>
         </div>
         <div class="country-summary-content">
           <div id="countryBreakdown" class="country-breakdown"></div>
@@ -78,8 +78,8 @@
               <select id="partyFilter" aria-label="Filter by party"><option value="all">All parties</option></select>
             </label>
             <label class="country-control">
-              <span>Study country</span>
-              <select id="countryFilter" aria-label="Filter by study country">
+              <span>Last study country</span>
+              <select id="countryFilter" aria-label="Filter by last documented study country">
                 <option value="all">All countries</option>
               </select>
             </label>
@@ -93,7 +93,7 @@
                 <th scope="col">Adult child / context</th>
                 <th scope="col">Leader / office</th>
                 <th scope="col">Education</th>
-                <th scope="col">Study country</th>
+                <th scope="col">Last study country</th>
                 <th scope="col">Sources</th>
               </tr></thead>
               <tbody id="recordRows"></tbody>

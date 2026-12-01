@@ -14,10 +14,12 @@ export function publicData() {
   };
   const publicProfiles = allProfiles.map(({
     ministerId, person, relation, relationSource, education,
-    educationSource, studyCountries
+    educationSource, studyCountries, finalStudyCountry, finalStudyCountrySource
   }) => ({
     ministerId, person, relation, relationSource, education,
-    educationSource, studyCountries
+    educationSource, studyCountries,
+    finalStudyCountry: finalStudyCountry || studyCountries.at(-1) || null,
+    ...(finalStudyCountrySource ? { finalStudyCountrySource } : {})
   }));
   return { roster: publicRoster, leaders, profiles: publicProfiles };
 }
