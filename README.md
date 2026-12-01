@@ -20,6 +20,8 @@ Set the project **Root Directory** to the repository root and the Framework Pres
 
 The hosted site currently displays the sourced directory in read-only mode. Community submissions, comments, and moderation use a local JSON file and moderator token; Vercel Functions cannot persist that file. The hosted controls stay hidden until durable storage and hosted moderation are added. Local `npm start` keeps the full forum workflow.
 
+Vercel Web Analytics is loaded by the static HTML page. After enabling Analytics in the Vercel project, redeploy the latest commit; page views will then appear in the project's Analytics dashboard. The static site does not need an analytics npm package.
+
 ## Editorial rules
 
 - Only adults may be named, and only when the relevant fact has already been reported by a reputable source or publicly disclosed by the person or institution.
