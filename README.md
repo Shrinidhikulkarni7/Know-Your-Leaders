@@ -1,4 +1,4 @@
-# Public Record India (local prototype)
+# Public Record India
 
 A source-led public discussion site about publicly documented adult children of India's Union Cabinet ministers. The roster uses the [Prime Minister's Office list dated 25 July 2026](https://www.pmindia.gov.in/en/news_updates/portfolios-of-the-union-council-of-ministers-2/). An empty field means **not verified**, not that a minister has no children or that the answer is negative.
 
@@ -14,6 +14,12 @@ Open <http://localhost:4173>. On first run, the server creates `.local-admin-tok
 
 Set `PORT` to use a different port. `npm test` checks the server's API and moderation flow.
 
+## Deploy on Vercel
+
+Set the project **Root Directory** to the repository root and the Framework Preset to **Other**. The tracked `vercel.json` serves `public/` as the site and `api/data.js` supplies the directory data. Push this change and redeploy; no build command or environment variables are needed for the directory.
+
+The hosted site currently displays the sourced directory in read-only mode. Community submissions, comments, and moderation use a local JSON file and moderator token; Vercel Functions cannot persist that file. The hosted controls stay hidden until durable storage and hosted moderation are added. Local `npm start` keeps the full forum workflow.
+
 ## Editorial rules
 
 - Only adults may be named, and only when the relevant fact has already been reported by a reputable source or publicly disclosed by the person or institution.
@@ -21,4 +27,4 @@ Set `PORT` to use a different port. `npm test` checks the server's API and moder
 - Do not post schools of minors, precise addresses, contact details, live whereabouts, or rumours.
 - Submissions are a queue for review, not automatically published facts. Correct or remove disputed claims promptly.
 
-This is a local prototype. Before internet hosting, add persistent hosted storage, abuse controls, account security, and a review process.
+Before enabling the hosted forum, add persistent storage, abuse controls, account security, and a review process.

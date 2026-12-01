@@ -9,7 +9,7 @@ const dir = await mkdtemp(path.join(tmpdir(), 'public-record-test-'));
 process.env.NO_LISTEN = '1';
 process.env.DATA_PATH = path.join(dir, 'forum.json');
 process.env.TOKEN_PATH = path.join(dir, 'token');
-const { handle } = await import('./server.js');
+const { handle } = await import('./local-server.js');
 
 async function request(method, url, body, token) {
   const input = body ? Buffer.from(JSON.stringify(body)) : Buffer.alloc(0);

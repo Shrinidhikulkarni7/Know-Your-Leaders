@@ -172,10 +172,12 @@ function renderDetail() {
     if (profile.citizenshipSource) sourceList.append(sourceItem('Citizenship source', profile.citizenshipSource));
   } else if (minister.familyStatusSource) sourceList.append(sourceItem('Family context source', minister.familyStatusSource));
   sources.append(sourceList);
-  const suggest = el('button', 'detail-submit', 'Suggest a source or correction');
-  suggest.type = 'button';
-  suggest.addEventListener('click', openSubmit);
-  sources.append(suggest);
+  if (data.communityEnabled !== false) {
+    const suggest = el('button', 'detail-submit', 'Suggest a source or correction');
+    suggest.type = 'button';
+    suggest.addEventListener('click', openSubmit);
+    sources.append(suggest);
+  }
   panel.append(sources);
 
   const method = detailSection('Reading this record');
@@ -193,6 +195,7 @@ function renderDetail() {
     panel.append(community);
   }
 
+  if (data.communityEnabled === false) return;
   const discussion = detailSection('Discussion (moderated)');
   const comments = data.published.filter(p => p.type === 'comment' && p.ministerId === selected);
   if (!comments.length) discussion.append(el('p', 'discussion-empty', 'No reviewed comments yet. Add a question or correction for review.'));
@@ -284,6 +287,9 @@ async function refresh() {
   const response = await fetch('/api/data');
   if (!response.ok) throw new Error('Could not load directory');
   data = await response.json();
+  const communityEnabled = data.communityEnabled !== false;
+  document.querySelectorAll('[data-community]').forEach(node => { node.hidden = !communityEnabled; });
+  $('#communityNotice').hidden = communityEnabled;
   $('#coverageMinisters').textContent = data.roster.ministers.length;
   $('#coverageProfiles').textContent = data.profiles.length;
   $('#coverageResidence').textContent = data.profiles.filter(p => p.residenceCountry).length;

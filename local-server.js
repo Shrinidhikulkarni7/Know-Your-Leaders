@@ -66,7 +66,7 @@ async function handle(req, res) {
 
   try {
     if (req.method === 'GET' && url.pathname === '/api/data') {
-      return json(res, 200, { roster, profiles, published: state.published });
+      return json(res, 200, { roster, profiles, published: state.published, communityEnabled: true });
     }
     if (req.method === 'GET' && url.pathname === '/api/pending') {
       return authorized(req) ? json(res, 200, state.pending) : json(res, 401, { error: 'Admin token required' });
